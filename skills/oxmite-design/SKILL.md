@@ -107,11 +107,11 @@ Turn the answers into build options:
 
 | Section choice | Section id |
 |---|---|
-| 1 Hero | `hero-photo-mosaic` (places, people), `hero-slideshow` (hotels, travel, animated), `hero-orbit` (creative, animated), `hero-split-mockup` (software), `hero-centered-media` (shops, food), `hero-search` (directories) |
+| 1 Hero | `hero-photo-mosaic` (places, people), `hero-slideshow` (hotels, travel, animated), `hero-orbit` (creative, animated), `hero-kinetic` (campaigns, bold), `hero-photo-strip` (hotels, premium, dark), `hero-split-mockup` (software), `hero-centered-media` (shops, food), `hero-search` (directories) |
 | 2 Services or products | `cards-3up` |
 | 3 Features grid | `cards-bento` |
 | 4 Why choose us | `cards-values` |
-| 5 How it works | `steps-numbered` |
+| 5 How it works | `steps-numbered`, or `feature-scroll-scene` if they want it animated |
 | 6 Gallery | `gallery-filter` |
 | 7 Pricing | `pricing-tiers` |
 | 8 Testimonials | `testimonials-carousel` |
@@ -218,7 +218,11 @@ Built into `templates/base.html`, all disabled under prefers-reduced-motion:
 - Scroll reveal and card hover lift on every page (automatic).
 - `data-oxd-count` on a number makes it count up (used in `stats-band`).
 - `data-oxd-autoplay="5000"` + a Pause button auto-advances `hero-slideshow` and `feature-accordion-media`.
-- Rotating ring in `hero-orbit`, scrolling strip in `logos-marquee`.
+- `hero-orbit`: photos travel an ellipse around the headline; one word in the headline changes.
+- `hero-kinetic`: giant words change over a full photo (`data-oxd-words="one|two|three"`).
+- `hero-photo-strip`, `logos-marquee`: continuously moving strips.
+- `feature-scroll-scene`: a sticky stage whose background and screen change as the visitor scrolls.
+- Anything that moves by itself has a Pause button: keep it.
 
 ## Design language (summary — full rules in data/patterns.json and data/rules.json)
 - Clean white canvas, one brand color, a very light `surface` band to alternate sections.

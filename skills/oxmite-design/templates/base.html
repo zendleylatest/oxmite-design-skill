@@ -28,14 +28,18 @@ tailwind.config = {{TAILWIND_CONFIG}};
   @keyframes oxd-scroll { from { transform: translateX(0); } to { transform: translateX(min(0px, calc(100vw - 100%))); } }
   @media (prefers-reduced-motion: reduce) { .oxd-marquee { width: auto; flex-wrap: wrap; justify-content: center; } [data-oxd-marquee-toggle] { display: none; } }
   /* Motion. Reveal classes are added by JS, so content stays visible if the script does not run. */
-  .oxd-reveal { opacity: 0; translate: 0 32px; transition: opacity .7s ease, translate .7s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease; }
+  .oxd-reveal { opacity: 0; translate: 0 32px; transition: opacity .7s ease, translate .42s cubic-bezier(.165,.84,.44,1), box-shadow .42s cubic-bezier(.165,.84,.44,1); }
   .oxd-reveal.oxd-in { opacity: 1; translate: 0 0; }
   main article.oxd-in:hover { translate: 0 -6px; box-shadow: 0 24px 48px -24px rgba(15,23,42,.35); }
   [role="tabpanel"]:not([hidden]), [data-oxd-slide]:not([hidden]) { animation: oxd-fade .6s ease; }
   @keyframes oxd-fade { from { opacity: 0; translate: 0 14px; } to { opacity: 1; translate: 0 0; } }
-  .oxd-orbit { animation: oxd-spin 60s linear infinite; } .oxd-orbit .oxd-orbit-item { animation: oxd-spin 60s linear infinite reverse; }
-  .oxd-orbit.oxd-paused, .oxd-orbit.oxd-paused .oxd-orbit-item { animation-play-state: paused; }
-  @keyframes oxd-spin { to { rotate: 360deg; } }
+  [data-oxd-words] { animation: oxd-word .5s cubic-bezier(.165,.84,.44,1); }
+  @keyframes oxd-word { from { opacity: 0; translate: 0 .45em; } to { opacity: 1; translate: 0 0; } }
+  .oxd-scene { height: 300vh; } .oxd-stage { position: sticky; top: 68px; height: calc(100vh - 68px); overflow: hidden; }
+  .oxd-layer { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity .6s ease, visibility .6s; }
+  .oxd-layer > article { translate: 0 48px; transition: translate .6s cubic-bezier(.165,.84,.44,1); }
+  .oxd-layer.oxd-active { opacity: 1; visibility: visible; } .oxd-layer.oxd-active > article { translate: 0 0; }
+  @media (prefers-reduced-motion: reduce) { .oxd-scene, .oxd-stage { height: auto; position: static; } .oxd-layer { position: static; opacity: 1; visibility: visible; } .oxd-layer > article { translate: 0 0; } [data-oxd-pause] { display: none; } }
   @media (prefers-reduced-motion: reduce) { .oxd-reveal { opacity: 1; translate: 0 0; } [data-oxd-autoplay-toggle] { display: none; } }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 </style>
@@ -149,7 +153,7 @@ tailwind.config = {{TAILWIND_CONFIG}};
   // Scroll reveal: headings, cards, FAQ rows and media fade up, siblings one after another
   if (!reduce && 'IntersectionObserver' in window) {
     const pick = 'main section :is(h1, h2, article, details, [data-oxd-media])';
-    const targets = [...document.querySelectorAll(pick)].filter(el => !el.closest('[data-oxd-marquee-track]') && !el.parentElement.closest('article, [data-oxd-media]'));
+    const targets = [...document.querySelectorAll(pick)].filter(el => !el.closest('[data-oxd-marquee-track], [data-oxd-orbit], [data-oxd-scene]') && !el.parentElement.closest('article, [data-oxd-media]'));
     const io = new IntersectionObserver(entries => entries.forEach(e => {
       if (!e.isIntersecting) return;
       e.target.classList.add('oxd-in');
@@ -203,6 +207,68 @@ tailwind.config = {{TAILWIND_CONFIG}};
       if (tabs.length) tabs[(tabs.findIndex(t => t.getAttribute('aria-selected') === 'true') + 1) % tabs.length].click();
       else root.querySelector('[data-oxd-next]')?.click();
     }, Number(root.dataset.oxdAutoplay) || 5000);
+  });
+  // Pause button for orbit and changing words: <button data-oxd-pause> stops everything in its section
+  document.querySelectorAll('[data-oxd-pause]').forEach(b => b.addEventListener('click', () => {
+    const section = b.closest('section'), paused = section.dataset.paused !== 'true';
+    section.dataset.paused = paused;
+    b.textContent = paused ? 'Play' : 'Pause';
+    b.setAttribute('aria-pressed', String(paused));
+  }));
+  const isPaused = el => el.closest('section')?.dataset.paused === 'true';
+
+  // Changing word: <span data-oxd-words="one|two|three">one</span>
+  document.querySelectorAll('[data-oxd-words]').forEach(el => {
+    const words = el.dataset.oxdWords.split('|');
+    if (reduce || words.length < 2) return;
+    let i = 0;
+    setInterval(() => {
+      if (isPaused(el) || document.hidden) return;
+      i = (i + 1) % words.length;
+      el.textContent = words[i];
+      el.style.animation = 'none'; void el.offsetWidth; el.style.animation = '';
+    }, 2200);
+  });
+
+  // Orbit: items travel an ellipse; the ones at the back are smaller and faded
+  document.querySelectorAll('[data-oxd-orbit]').forEach(root => {
+    const items = [...root.querySelectorAll('.oxd-orbit-item')];
+    let turn = 0, last = null;
+    const place = () => {
+      const w = root.clientWidth, h = root.clientHeight;
+      items.forEach((el, i) => {
+        const a = turn + (i / items.length) * Math.PI * 2, depth = (Math.sin(a) + 1) / 2;
+        const x = w / 2 + Math.cos(a) * w * 0.44 - el.offsetWidth / 2;
+        const y = h / 2 + Math.sin(a) * h * (w < 640 ? 0.43 : 0.39) - el.offsetHeight / 2;
+        el.style.transform = `translate(${x}px, ${y}px) scale(${0.5 + depth * 0.6})`;
+        // on phones, photos fade out while they pass beside the headline so the text stays readable
+        const clear = w < 640 ? Math.min(Math.max((Math.abs(Math.sin(a)) - 0.6) / 0.3, 0), 1) : 1;
+        el.style.opacity = String((0.4 + depth * 0.6) * clear);
+        el.style.zIndex = String(Math.round(depth * 50));
+      });
+    };
+    place();
+    window.addEventListener('resize', place);
+    if (reduce) return;
+    const frame = now => {
+      if (last !== null && !isPaused(root)) { turn += (now - last) / 40000 * Math.PI * 2; place(); }
+      last = now;
+      requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  });
+
+  // Scroll scene: the layer shown depends on how far the visitor has scrolled through it
+  document.querySelectorAll('[data-oxd-scene]').forEach(scene => {
+    const layers = [...scene.querySelectorAll('[data-oxd-layer]')];
+    if (reduce) return;
+    const update = () => {
+      const r = scene.getBoundingClientRect(), room = r.height - window.innerHeight;
+      const t = Math.min(Math.max(-r.top / (room || 1), 0), 0.999);
+      layers.forEach((l, i) => l.classList.toggle('oxd-active', i === Math.floor(t * layers.length)));
+    };
+    window.addEventListener('scroll', update, { passive: true });
+    update();
   });
 })();
 </script>

@@ -1,6 +1,6 @@
 {
   "name": "oxmite-design-skill",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Oxmite's own landing-page design library + Claude skill. Search patterns, pick a design system, and assemble Tailwind landing pages from your own section templates.",
   "type": "module",
   "bin": {

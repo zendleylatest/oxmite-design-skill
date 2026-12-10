@@ -27,7 +27,9 @@ const MAX = 7;
 const HEROES = [
   ['hero-photo-mosaic', 'Photo mosaic'],
   ['hero-slideshow', 'Photo slideshow (animated)'],
-  ['hero-orbit', 'Rotating photo ring (animated)'],
+  ['hero-orbit', 'Photos orbiting a headline (animated)'],
+  ['hero-kinetic', 'Big changing words on a photo (animated)'],
+  ['hero-photo-strip', 'Moving photo strip, dark (animated)'],
   ['hero-centered-media', 'Centered with large media'],
   ['hero-split-mockup', 'Split: text and product mockup'],
   ['hero-search', 'Search bar (directories)'],
@@ -38,6 +40,7 @@ const SECTIONS = [
   ['cards-bento', 'Features grid'],
   ['feature-accordion-media', 'Feature showcase (auto-rotating)'],
   ['cards-values', 'Why choose us'],
+  ['feature-scroll-scene', 'Scroll story (animated)'],
   ['steps-numbered', 'How it works'],
   ['gallery-filter', 'Gallery or portfolio'],
   ['stats-band', 'Key numbers (count-up)'],

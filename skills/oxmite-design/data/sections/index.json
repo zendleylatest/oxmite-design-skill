@@ -649,7 +649,51 @@
       "creative",
       "portfolio"
     ],
-    "notes": "Centered headline inside a slowly rotating ring of 8 photo tiles, with Pause. Ring is hidden on phones.",
+    "notes": "Headline with a changing word, surrounded by 12 photos travelling an ellipse (small and faded at the back, large in front), with Pause.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "hero-kinetic",
+    "type": "hero",
+    "file": "hero-kinetic.html",
+    "tags": [
+      "animated",
+      "kinetic",
+      "words",
+      "full photo",
+      "bold",
+      "campaign"
+    ],
+    "notes": "Full-width rounded photo with giant words that change, then H1 and button, with Pause.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "hero-photo-strip",
+    "type": "hero",
+    "file": "hero-photo-strip.html",
+    "tags": [
+      "animated",
+      "moving photos",
+      "dark",
+      "premium",
+      "hotel",
+      "enterprise"
+    ],
+    "notes": "Black hero: a moving strip of large rounded photos above a big left-aligned H1, with Pause.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "feature-scroll-scene",
+    "type": "feature",
+    "file": "feature-scroll-scene.html",
+    "tags": [
+      "animated",
+      "scroll",
+      "sticky",
+      "storytelling",
+      "how it works"
+    ],
+    "notes": "Sticky full-screen stage: background and screen card change through 3 steps as the visitor scrolls.",
     "source": "pattern-study"
   }
 ]
