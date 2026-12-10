@@ -5,7 +5,8 @@
  *   oxmite-design search "<query>" [--type hero] [-n 5] [--json]
  *   oxmite-design system "<query>" [--json]
  *   oxmite-design build  "<query>" --brand "Name" [--out page.html] [--sections a,b,c]
- *                        [--palette id] [--fonts id] [--title "..."] [--description "..."]
+ *                        [--palette id | --primary "#hex" [--accent "#hex"]]
+ *                        [--fonts id] [--title "..."] [--description "..."]
  *   oxmite-design list   [sections|palettes|fonts|industries|patterns]
  *
  * No dependencies. Node >= 18.
@@ -76,16 +77,53 @@ function rank(items, query, k1 = 1.2, b = 0.75) {
 }
 const byId = (list, id) => list.find((x) => x.id === id);
 
+// ---------- custom colors ----------
+const MAX_SECTIONS = 7; // content sections the user picks; nav, sub-nav and footer don't count
+
+function hexToRgb(value, flag) {
+  const m = String(value).trim().match(/^#?([0-9a-f]{6})$/i);
+  if (!m) { console.error(`${flag} needs a 6-digit hex color, e.g. ${flag} "#1C5A42"`); process.exit(1); }
+  return [0, 2, 4].map((i) => parseInt(m[1].slice(i, i + 2), 16));
+}
+const rgbToHex = (rgb) => '#' + rgb.map((c) => Math.round(c).toString(16).padStart(2, '0')).join('').toUpperCase();
+const mix = (rgb, target, amount) => rgb.map((c) => c + (target - c) * amount);
+function contrastOnWhite(rgb) {
+  const [r, g, b] = rgb.map((c) => { const s = c / 255; return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4; });
+  return 1.05 / (0.2126 * r + 0.7152 * g + 0.0722 * b + 0.05);
+}
+function customPalette(primary, accent) {
+  let base = hexToRgb(primary, '--primary');
+  // brand-600 carries white button text, so darken light colors until it is readable (4.5:1)
+  while (contrastOnWhite(base) < 4.5) base = mix(base, 0, 0.05);
+  const tint = (a) => rgbToHex(mix(base, 255, a));
+  const shade = (a) => rgbToHex(mix(base, 0, a));
+  return {
+    id: 'custom',
+    name: 'Custom colors',
+    brand: { 50: tint(0.93), 100: tint(0.86), 200: tint(0.72), 300: tint(0.52), 400: tint(0.3), 500: tint(0.12), 600: rgbToHex(base), 700: shade(0.18), 800: shade(0.34), 900: shade(0.48), 950: shade(0.68) },
+    accent: accent && accent !== true ? rgbToHex(hexToRgb(accent, '--accent')) : shade(0.18),
+    surface: tint(0.96),
+    ink: '#111827',
+  };
+}
+
 // ---------- design system ----------
 function designSystem(query, opts = {}) {
   const industryHit = rank(db.industries, query)[0];
   const industry = industryHit.score > 0 ? industryHit.item : byId(db.industries, 'saas-platform');
   const pattern = byId(db.patterns, industry.pattern);
-  const palette = byId(db.palettes, opts.palette || industry.palette) || db.palettes[0];
+  const palette = opts.primary
+    ? customPalette(opts.primary, opts.accent)
+    : byId(db.palettes, opts.palette || industry.palette) || db.palettes[0];
   const fonts = byId(db.fonts, opts.fonts || industry.typography) || db.fonts[0];
   const sections = (opts.sections ? String(opts.sections).split(',') : industry.sections)
     .map((id) => byId(db.sections, id.trim()))
     .filter(Boolean);
+  const picked = sections.filter((s) => !['nav', 'subnav', 'footer'].includes(s.type));
+  if (opts.sections && picked.length > MAX_SECTIONS) {
+    console.error(`Too many sections: ${picked.length} chosen, the maximum is ${MAX_SECTIONS} (nav and footer not counted).`);
+    process.exit(1);
+  }
   return {
     query,
     matched: industryHit.score > 0 ? industry.id : `${industry.id} (default — no strong match)`,
@@ -215,7 +253,8 @@ switch (cmd) {
   search "<query>" [--type hero] [-n 5] [--json]   find sections, patterns, palettes, fonts
   system "<query>" [--json]                         recommended design system + section order
   build  "<query>" --brand "Name" --out page.html   assemble a Tailwind page from your sections
-         [--sections a,b,c] [--palette id] [--fonts id] [--title ".."] [--description ".."]
+         [--sections a,b,c] (max 7 + nav/footer) [--palette id]
+         [--primary "#hex" --accent "#hex"] [--fonts id] [--title ".."] [--description ".."]
   list   sections|palettes|fonts|industries|patterns
 
 Examples:

@@ -14,10 +14,101 @@ to `bin/oxmite-design.js`.
 
 ## Workflow
 
-### 1. Understand the brief
-Extract: the business / product, industry, city or market, the page's ONE goal (orders, bookings,
-sign-ups, calls), the primary SEO keyword, and any real content the user gave (services, prices,
-phone, testimonials). Never invent proof: no fake stats, reviews, client logos or prices.
+### 1. Ask the user first (required)
+When the user asks for a new landing page, do NOT run `build` or write any HTML yet. Send the
+questions below as ONE message, then stop and wait for the reply.
+
+- Always ask in **English**, even if the user wrote in another language. (The language of the page
+  itself is whatever the user asks for; default English.)
+- Skip anything the user already answered in their prompt, and briefly confirm what you took from it.
+- Send it as a normal chat message, so all color schemes and sections are visible at once.
+- Mark your recommendation for this business with "(Recommended)" next to one color scheme and
+  list the section numbers you would pick.
+- If the user says "you decide", use your recommendations and continue.
+
+Message to send:
+
+> Before I build your landing page, I need three things.
+>
+> **1. Color scheme**
+> I recommend choosing one of these ready-made schemes. They are tested for readability and will
+> give you the best-looking page.
+>
+> | # | Color scheme | Main color | Accent | Works well for |
+> |---|---|---|---|---|
+> | 1 | Clean Blue | `#1A6EE0` | `#0F9D58` | software, agencies, corporate |
+> | 2 | Builder Violet | `#7C3AED` | `#DB2777` | startups, creative, apps |
+> | 3 | Local Green | `#039855` | `#F79009` | restaurants, shops, local business |
+> | 4 | Commerce Teal | `#158884` | `#EA580C` | online stores |
+> | 5 | Care Indigo | `#4F46E5` | `#E11D48` | clinics, education |
+> | 6 | Beauty Rose | `#E11D53` | `#7C3AED` | salons, spas, fashion |
+> | 7 | **Custom** | your color | your color | send your brand colors (hex codes or color names) |
+>
+> **2. Sections (choose up to 7)**
+> The navigation bar and footer are added automatically.
+>
+> 1. Hero (headline and photos)
+> 2. Services or products
+> 3. Features grid
+> 4. Why choose us
+> 5. How it works
+> 6. Gallery or portfolio
+> 7. Pricing plans
+> 8. Customer testimonials
+> 9. Key numbers
+> 10. Client logos
+> 11. Special offers
+> 12. FAQ
+> 13. Contact or booking form
+> 14. Closing call-to-action banner
+> 15. Latest news
+>
+> **3. Your business**
+> - Business name
+> - What you do, and your city
+> - Main goal of the page (calls, bookings, orders, sign-ups)
+> - Services or products, with prices if you want them shown
+> - Phone, WhatsApp, email, address
+> - Real reviews, numbers or client names (skip if you have none)
+>
+> Reply like this: *"Color 3, sections 1, 2, 6, 8, 12, 13"* followed by your business details.
+
+After the reply:
+- More than 7 sections: say the limit is 7 and ask which to drop (suggest which). Never add extra
+  content sections on your own.
+- Neither 13 nor 14 chosen: the page buttons need a target, so ask to swap one section for it.
+- Business name, what they do, or a contact method missing: ask once for just those. For anything
+  else missing, leave that content out.
+- Never invent proof: no fake stats, reviews, client logos or prices. If a chosen section needs
+  proof the user does not have, say so and suggest another section.
+
+Turn the answers into build options:
+
+| Color choice | Option |
+|---|---|
+| 1 to 6 | `--palette clean-blue` / `builder-violet` / `local-green` / `commerce-teal` / `care-indigo` / `beauty-rose` |
+| 7 custom | `--primary "#1C5A42" --accent "#C9A24B"` (turn color names into hex yourself; a very light main color is darkened so button text stays readable, so tell the user if that happens) |
+
+| Section choice | Section id |
+|---|---|
+| 1 Hero | `hero-photo-mosaic` (places, people), `hero-split-mockup` (software), `hero-centered-media` (shops, food), `hero-search` (directories) |
+| 2 Services or products | `cards-3up` |
+| 3 Features grid | `cards-bento` |
+| 4 Why choose us | `cards-values` |
+| 5 How it works | `steps-numbered` |
+| 6 Gallery | `gallery-filter` |
+| 7 Pricing | `pricing-tiers` |
+| 8 Testimonials | `testimonials-carousel` |
+| 9 Key numbers | `stats-band` |
+| 10 Client logos | `logos-marquee` |
+| 11 Special offers | `offers-picker` |
+| 12 FAQ | `faq-accordion` |
+| 13 Contact form | `lead-form` |
+| 14 Closing banner | `cta-final` |
+| 15 Latest news | `resources-updates` |
+
+`--sections` is always `nav-sticky-tabs,<chosen ids, hero first, form or banner last>,footer-columns`.
+If both 13 and 14 are chosen, use only `lead-form` and offer one other section instead.
 
 ### 2. Get the design system
 ```bash
@@ -41,8 +132,13 @@ finished Oxmite pages, with real styling. The generic ones contain `[placeholder
 ```bash
 node bin/oxmite-design.js build "<same query>" --brand "Business Name" \
   --title "<Primary keyword> | Brand" --description "<150-char meta description>" \
-  --out <project>/index.html [--sections nav-sticky-tabs,hero-split-mockup,...,footer-columns]
+  --out <project>/index.html \
+  --palette <id> \
+  --sections nav-sticky-tabs,<the user's chosen sections>,footer-columns
 ```
+Always pass the user's color choice and sections from step 1. For custom colors, replace
+`--palette <id>` with `--primary "#hex" --accent "#hex"`. The CLI rejects more than 7 sections
+(nav, sub-nav and footer not counted).
 Rules: `nav-sticky-tabs` (or another nav) first, a `footer` last. All primary CTAs link to `#start`
 (the final CTA section).
 
