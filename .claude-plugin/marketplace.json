@@ -1,0 +1,16 @@
+{
+  "name": "oxmite-design",
+  "owner": { "name": "Oxmite" },
+  "metadata": {
+    "description": "Oxmite's landing-page design library: search patterns, pick a design system, assemble Tailwind pages."
+  },
+  "plugins": [
+    {
+      "name": "oxmite-design",
+      "source": "./",
+      "description": "Oxmite house-style landing pages: palettes, font pairings, section templates and a Node CLI that builds a Tailwind index.html.",
+      "version": "0.1.0",
+      "category": "design"
+    }
+  ]
+}

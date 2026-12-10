@@ -6,7 +6,7 @@ out/
 dist/
 
 # Third-party reference screenshots (Google pages) - keep local, do not publish
-examples/references/
+**/examples/references/
 
 # OS / editor
 .DS_Store
