@@ -622,5 +622,34 @@
     ],
     "notes": "Split closing section with a lead form (segment, name, phone, email, message). id=start, so use it INSTEAD of cta-final.",
     "source": "pattern-study"
+  },
+  {
+    "id": "hero-slideshow",
+    "type": "hero",
+    "file": "hero-slideshow.html",
+    "tags": [
+      "slideshow",
+      "carousel",
+      "animated",
+      "photos",
+      "hotel",
+      "autoplay"
+    ],
+    "notes": "Centered H1 over a large auto-advancing photo slideshow with prev / pause / next.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "hero-orbit",
+    "type": "hero",
+    "file": "hero-orbit.html",
+    "tags": [
+      "orbit",
+      "animated",
+      "rotating",
+      "creative",
+      "portfolio"
+    ],
+    "notes": "Centered headline inside a slowly rotating ring of 8 photo tiles, with Pause. Ring is hidden on phones.",
+    "source": "pattern-study"
   }
 ]

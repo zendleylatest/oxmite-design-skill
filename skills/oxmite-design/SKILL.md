@@ -15,8 +15,24 @@ to `bin/oxmite-design.js`.
 ## Workflow
 
 ### 1. Ask the user first (required)
-When the user asks for a new landing page, do NOT run `build` or write any HTML yet. Send the
-questions below as ONE message, then stop and wait for the reply.
+When the user asks for a new landing page, do NOT run `build` or write any HTML yet. Collect the
+answers first, with the form.
+
+#### 1a. Open the form (default)
+Run this in the background (it waits up to 9 minutes for the user):
+```bash
+node scripts/form.js --out <project>/brief.json
+```
+It opens a form in the user's browser with color swatches (or custom colors), a section picker
+(max 7) and business fields. Tell the user in English: "I opened a form in your browser. Fill it in
+and press Submit." and give them the link the command printed. When the command finishes, it prints
+the answers: `colorArgs` and `sections` go straight into `build`, `business` is the content.
+Then go to step 2.
+
+#### 1b. Ask in chat (only if the form cannot work)
+Use this when you are not running on the user's own computer (claude.ai, a cloud sandbox), the
+command fails, or the user did not submit in time. Send the questions below as ONE message, then
+stop and wait for the reply.
 
 - Always ask in **English**, even if the user wrote in another language. (The language of the page
   itself is whatever the user asks for; default English.)
@@ -91,7 +107,7 @@ Turn the answers into build options:
 
 | Section choice | Section id |
 |---|---|
-| 1 Hero | `hero-photo-mosaic` (places, people), `hero-split-mockup` (software), `hero-centered-media` (shops, food), `hero-search` (directories) |
+| 1 Hero | `hero-photo-mosaic` (places, people), `hero-slideshow` (hotels, travel, animated), `hero-orbit` (creative, animated), `hero-split-mockup` (software), `hero-centered-media` (shops, food), `hero-search` (directories) |
 | 2 Services or products | `cards-3up` |
 | 3 Features grid | `cards-bento` |
 | 4 Why choose us | `cards-values` |
@@ -143,6 +159,16 @@ Rules: `nav-sticky-tabs` (or another nav) first, a `footer` last. All primary CT
 (the final CTA section).
 
 ### 5. Fill in the content (this is the real work)
+
+**Use the templates exactly as built.** The page the user gets must look and move like the section
+templates they picked:
+- Change ONLY text, links, images/video inside `data-oxd-media` boxes, and form fields the user needs.
+- Do NOT change a section's layout, grid, classes, order or animations, and do not replace it with
+  your own design. Repeating or deleting one card/row to match the content is fine.
+- Do NOT hand-write the page or rewrite the `<script>` and `<style>` from the template: they power
+  the animations. Colors come only from `--palette` / `--primary` / `--accent`; never add new ones.
+- Always start from `build`. If no template fits a request, say so instead of improvising.
+- Before finishing, compare each section with its file in `data/sections/` and undo any layout drift.
 Open the built file and replace EVERY `[placeholder]` with real, specific copy for this business:
 - H1 = the primary keyword in sentence case + the benefit. One H1 only.
 - Body copy: short, benefit-first, plain words. Use the user's facts.
@@ -186,6 +212,13 @@ Also available: `testimonials-tabs-stats`, `resources-updates`.
 - `subnav-anchor` goes right after the nav; delete links whose section is not on the page.
 - `calculator-estimate`: put the client's real rates in the `<option value>`s, or remove the section.
 - `lead-form`: set the form `action` to a real endpoint before publishing.
+
+## Motion
+Built into `templates/base.html`, all disabled under prefers-reduced-motion:
+- Scroll reveal and card hover lift on every page (automatic).
+- `data-oxd-count` on a number makes it count up (used in `stats-band`).
+- `data-oxd-autoplay="5000"` + a Pause button auto-advances `hero-slideshow` and `feature-accordion-media`.
+- Rotating ring in `hero-orbit`, scrolling strip in `logos-marquee`.
 
 ## Design language (summary — full rules in data/patterns.json and data/rules.json)
 - Clean white canvas, one brand color, a very light `surface` band to alternate sections.

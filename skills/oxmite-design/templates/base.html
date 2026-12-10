@@ -27,6 +27,16 @@ tailwind.config = {{TAILWIND_CONFIG}};
   .oxd-marquee { animation: oxd-scroll 30s linear infinite alternate; } .oxd-marquee.oxd-paused { animation-play-state: paused; }
   @keyframes oxd-scroll { from { transform: translateX(0); } to { transform: translateX(min(0px, calc(100vw - 100%))); } }
   @media (prefers-reduced-motion: reduce) { .oxd-marquee { width: auto; flex-wrap: wrap; justify-content: center; } [data-oxd-marquee-toggle] { display: none; } }
+  /* Motion. Reveal classes are added by JS, so content stays visible if the script does not run. */
+  .oxd-reveal { opacity: 0; translate: 0 32px; transition: opacity .7s ease, translate .7s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease; }
+  .oxd-reveal.oxd-in { opacity: 1; translate: 0 0; }
+  main article.oxd-in:hover { translate: 0 -6px; box-shadow: 0 24px 48px -24px rgba(15,23,42,.35); }
+  [role="tabpanel"]:not([hidden]), [data-oxd-slide]:not([hidden]) { animation: oxd-fade .6s ease; }
+  @keyframes oxd-fade { from { opacity: 0; translate: 0 14px; } to { opacity: 1; translate: 0 0; } }
+  .oxd-orbit { animation: oxd-spin 60s linear infinite; } .oxd-orbit .oxd-orbit-item { animation: oxd-spin 60s linear infinite reverse; }
+  .oxd-orbit.oxd-paused, .oxd-orbit.oxd-paused .oxd-orbit-item { animation-play-state: paused; }
+  @keyframes oxd-spin { to { rotate: 360deg; } }
+  @media (prefers-reduced-motion: reduce) { .oxd-reveal { opacity: 1; translate: 0 0; } [data-oxd-autoplay-toggle] { display: none; } }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 </style>
 <script type="application/ld+json">
@@ -135,6 +145,64 @@ tailwind.config = {{TAILWIND_CONFIG}};
     const sync = () => { b.setAttribute('aria-label', v.paused ? 'Play video' : 'Pause video'); b.dataset.state = v.paused ? 'paused' : 'playing'; };
     b.addEventListener('click', () => { v.paused ? v.play() : v.pause(); sync(); });
     v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
+  });
+  // Scroll reveal: headings, cards, FAQ rows and media fade up, siblings one after another
+  if (!reduce && 'IntersectionObserver' in window) {
+    const pick = 'main section :is(h1, h2, article, details, [data-oxd-media])';
+    const targets = [...document.querySelectorAll(pick)].filter(el => !el.closest('[data-oxd-marquee-track]') && !el.parentElement.closest('article, [data-oxd-media]'));
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('oxd-in');
+      io.unobserve(e.target);
+      setTimeout(() => { e.target.style.transitionDelay = ''; }, 1200);
+    }), { threshold: 0.12 });
+    targets.forEach(el => {
+      const order = [...el.parentElement.children].filter(c => c.tagName === el.tagName).indexOf(el);
+      el.style.transitionDelay = `${Math.min(order, 5) * 90}ms`;
+      el.classList.add('oxd-reveal');
+      io.observe(el);
+    });
+  }
+
+  // Count up: <dd data-oxd-count>1,200+</dd> animates when it scrolls into view
+  if (!reduce && 'IntersectionObserver' in window) {
+    document.querySelectorAll('[data-oxd-count]').forEach(el => {
+      const m = el.textContent.trim().match(/^([^\d\[]*)(\d[\d,]*)([^\]]*)$/);
+      if (!m) return;
+      const end = Number(m[2].replace(/,/g, '')), commas = m[2].includes(',');
+      const io = new IntersectionObserver(([e]) => {
+        if (!e.isIntersecting) return;
+        io.disconnect();
+        const start = performance.now();
+        const tick = now => {
+          const t = Math.min((now - start) / 1400, 1), n = Math.round(end * (1 - Math.pow(1 - t, 3)));
+          el.textContent = m[1] + (commas ? n.toLocaleString('en-US') : n) + m[3];
+          if (t < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      }, { threshold: 0.5 });
+      io.observe(el);
+    });
+  }
+
+  // Autoplay for slides or tabs: [data-oxd-autoplay="5000"] with a [data-oxd-autoplay-toggle] button
+  document.querySelectorAll('[data-oxd-autoplay]').forEach(root => {
+    const button = root.querySelector('[data-oxd-autoplay-toggle]');
+    if (reduce || !button) return;
+    let paused = false, hover = false;
+    button.addEventListener('click', () => {
+      paused = !paused;
+      button.textContent = paused ? 'Play' : 'Pause';
+      button.setAttribute('aria-pressed', String(paused));
+    });
+    root.addEventListener('mouseenter', () => hover = true);
+    root.addEventListener('mouseleave', () => hover = false);
+    setInterval(() => {
+      if (paused || hover || document.hidden) return;
+      const tabs = [...root.querySelectorAll('[role="tab"]')];
+      if (tabs.length) tabs[(tabs.findIndex(t => t.getAttribute('aria-selected') === 'true') + 1) % tabs.length].click();
+      else root.querySelector('[data-oxd-next]')?.click();
+    }, Number(root.dataset.oxdAutoplay) || 5000);
   });
 })();
 </script>

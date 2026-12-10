@@ -116,11 +116,14 @@ function designSystem(query, opts = {}) {
     ? customPalette(opts.primary, opts.accent)
     : byId(db.palettes, opts.palette || industry.palette) || db.palettes[0];
   const fonts = byId(db.fonts, opts.fonts || industry.typography) || db.fonts[0];
-  const sections = (opts.sections ? String(opts.sections).split(',') : industry.sections)
+  // "--sections all" = catalog preview of every section, so the 7-section limit does not apply
+  const showAll = opts.sections === 'all';
+  const everything = ['nav-sticky-tabs', ...db.sections.filter((s) => !['nav', 'footer'].includes(s.type)).map((s) => s.id), 'footer-columns'];
+  const sections = (showAll ? everything : opts.sections ? String(opts.sections).split(',') : industry.sections)
     .map((id) => byId(db.sections, id.trim()))
     .filter(Boolean);
   const picked = sections.filter((s) => !['nav', 'subnav', 'footer'].includes(s.type));
-  if (opts.sections && picked.length > MAX_SECTIONS) {
+  if (opts.sections && !showAll && picked.length > MAX_SECTIONS) {
     console.error(`Too many sections: ${picked.length} chosen, the maximum is ${MAX_SECTIONS} (nav and footer not counted).`);
     process.exit(1);
   }
@@ -180,7 +183,11 @@ function build(query, args) {
   if (ids[ids.length - 1] !== 'footer-columns') console.warn('! Last section should be footer-columns (it closes <main>).');
 
   const body = ds.sections
-    .map((s) => `<!-- oxd:section id=${s.id} type=${s.type} -->\n` + readFileSync(join(DATA, 'sections', byId(db.sections, s.id).file), 'utf8').trim())
+    .map((s) => {
+      const html = `<!-- oxd:section id=${s.id} type=${s.type} -->\n` + readFileSync(join(DATA, 'sections', byId(db.sections, s.id).file), 'utf8').trim();
+      if (args.sections !== 'all' || ['nav', 'footer'].includes(s.type)) return html;
+      return `<p style="background:#111827;color:#fff;font:600 14px monospace;padding:10px 20px">${s.id}</p>\n${html}`;
+    })
     .join('\n\n');
   const vars = {
     TITLE: args.title && args.title !== true ? args.title : `[Page title with primary keyword] | ${brand}`,
