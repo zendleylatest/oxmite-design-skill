@@ -72,6 +72,25 @@ node scripts/ingest.js <project>/index.html --prefix <projectname> --tags "indus
 Review the generated entries in `data/sections/index.json` (fix wrong `type`s) and add any new
 palette or font pairing to `data/palettes.json` / `data/typography.json`.
 
+## Page types and the extra sections
+`system` picks these automatically from the query; use `--sections` to mix them into any page.
+
+| Query words | Page type | Signature sections |
+|---|---|---|
+| enterprise, b2b, cybersecurity, cloud | enterprise-it | `subnav-anchor`, `feature-accordion-media`, `lead-form` |
+| school, university, academy, courses | education | `hero-photo-mosaic`, `cards-audience-split`, `cards-values` |
+| directory, listing, claim, marketplace | directory-listing | `hero-search`, `stats-band` |
+| publisher, monetize, earnings, creator | publisher-monetize | `calculator-estimate` |
+| team, collaboration, subscription, pricing | team-software | `pricing-tiers`, `cards-bento`, `logos-marquee` |
+| advertising, ad platform, campaigns | ads-campaign | `gallery-filter`, `offers-picker` |
+
+Also available: `testimonials-tabs-stats`, `resources-updates`.
+
+- `lead-form` has `id="start"`: use it instead of `cta-final`, never both.
+- `subnav-anchor` goes right after the nav; delete links whose section is not on the page.
+- `calculator-estimate`: put the client's real rates in the `<option value>`s, or remove the section.
+- `lead-form`: set the form `action` to a real endpoint before publishing.
+
 ## Design language (summary — full rules in data/patterns.json and data/rules.json)
 - Clean white canvas, one brand color, a very light `surface` band to alternate sections.
 - Big sentence-case headings, `font-semibold`, tight tracking; lots of whitespace (`py-20 lg:py-28`).

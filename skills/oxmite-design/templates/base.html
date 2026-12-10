@@ -24,6 +24,9 @@ tailwind.config = {{TAILWIND_CONFIG}};
   details[open] .oxd-faq-icon { transform: rotate(45deg); }
   [data-oxd-track] { scrollbar-width: none; } [data-oxd-track]::-webkit-scrollbar { display: none; }
   :focus-visible { outline: 3px solid var(--oxd-ring, #3369EE); outline-offset: 2px; border-radius: 6px; }
+  .oxd-marquee { animation: oxd-scroll 30s linear infinite alternate; } .oxd-marquee.oxd-paused { animation-play-state: paused; }
+  @keyframes oxd-scroll { from { transform: translateX(0); } to { transform: translateX(min(0px, calc(100vw - 100%))); } }
+  @media (prefers-reduced-motion: reduce) { .oxd-marquee { width: auto; flex-wrap: wrap; justify-content: center; } [data-oxd-marquee-toggle] { display: none; } }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 </style>
 <script type="application/ld+json">
@@ -47,6 +50,29 @@ tailwind.config = {{TAILWIND_CONFIG}};
       btn.setAttribute('aria-expanded', String(open));
     });
     menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); }));
+  });
+
+  // Logo marquee pause: [data-oxd-marquee] with [data-oxd-marquee-track] + [data-oxd-marquee-toggle]
+  document.querySelectorAll('[data-oxd-marquee]').forEach(root => {
+    const track = root.querySelector('[data-oxd-marquee-track]'), b = root.querySelector('[data-oxd-marquee-toggle]');
+    b?.addEventListener('click', () => {
+      const paused = track.classList.toggle('oxd-paused');
+      b.textContent = paused ? 'Play' : 'Pause';
+      b.setAttribute('aria-pressed', String(paused));
+    });
+  });
+
+  // Calculator: [data-oxd-calc] = rate (<select> value) x quantity (<input type=range>)
+  document.querySelectorAll('[data-oxd-calc]').forEach(root => {
+    const rate = root.querySelector('[data-oxd-calc-rate]'), range = root.querySelector('[data-oxd-calc-range]');
+    const qty = root.querySelector('[data-oxd-calc-qty]'), out = root.querySelector('[data-oxd-calc-output]');
+    if (!rate || !range || !out) return;
+    const update = () => {
+      if (qty) qty.textContent = Number(range.value).toLocaleString();
+      const total = Number(rate.value) * Number(range.value);
+      out.textContent = total > 0 ? Math.round(total).toLocaleString() : '—';
+    };
+    rate.addEventListener('change', update); range.addEventListener('input', update); update();
   });
 
   // Tabs: [data-oxd-tabs] > [role=tab][aria-controls] + [role=tabpanel]

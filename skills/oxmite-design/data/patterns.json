@@ -63,5 +63,101 @@
       "Comparison table highlights our column; the table scrolls horizontally on phones.",
       "No invented stats, logos or testimonials — use [PLACEHOLDER] until real ones exist."
     ]
+  },
+  {
+    "id": "enterprise-solutions-page",
+    "name": "Enterprise / solutions page",
+    "tags": [
+      "enterprise",
+      "b2b",
+      "it",
+      "security",
+      "devices",
+      "solutions",
+      "sales"
+    ],
+    "inspiredBy": "Study of enterprise software and device-platform pages (patterns only)",
+    "sectionOrder": [
+      "nav",
+      "subnav",
+      "hero",
+      "logos?",
+      "feature",
+      "cards",
+      "stats",
+      "testimonials",
+      "pricing?",
+      "faq",
+      "form",
+      "footer"
+    ],
+    "principles": [
+      "Long pages get an in-page anchor bar under the header.",
+      "Let a vertical feature list swap one large screenshot instead of stacking every feature.",
+      "Every number carries a source line.",
+      "End on a short lead form, not just a button."
+    ]
+  },
+  {
+    "id": "audience-router-page",
+    "name": "Audience router page (education, healthcare, multi-segment)",
+    "tags": [
+      "education",
+      "school",
+      "healthcare",
+      "audience",
+      "segments",
+      "institution"
+    ],
+    "inspiredBy": "Study of education and healthcare solution pages (patterns only)",
+    "sectionOrder": [
+      "nav",
+      "hero",
+      "cards",
+      "feature",
+      "testimonials",
+      "values",
+      "faq",
+      "form",
+      "footer"
+    ],
+    "principles": [
+      "Open with real photos of people; send each audience to its own card early.",
+      "Segment the stories the same way as the audiences.",
+      "A quiet values row (privacy, accessibility, support) sits just before the contact form."
+    ]
+  },
+  {
+    "id": "self-serve-monetize-page",
+    "name": "Self-serve sign-up / pricing page",
+    "tags": [
+      "pricing",
+      "subscription",
+      "sign up",
+      "creator",
+      "publisher",
+      "monetize",
+      "collaboration"
+    ],
+    "inspiredBy": "Study of ad-platform, publisher and team-software home pages (patterns only)",
+    "sectionOrder": [
+      "nav",
+      "hero",
+      "logos",
+      "steps",
+      "feature",
+      "calculator?",
+      "stats",
+      "testimonials",
+      "pricing",
+      "faq",
+      "cta",
+      "footer"
+    ],
+    "principles": [
+      "Let visitors work out their own number (estimate calculator) before asking them to sign up.",
+      "Show plans openly; highlight exactly one.",
+      "Anything that moves by itself has a Pause control."
+    ]
   }
 ]

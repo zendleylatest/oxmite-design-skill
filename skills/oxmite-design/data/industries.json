@@ -219,5 +219,196 @@
     ],
     "ctaPrimary": "Book a discovery call",
     "ctaSecondary": "See our work"
+  },
+  {
+    "id": "enterprise-it",
+    "name": "Enterprise / B2B IT solutions",
+    "keywords": [
+      "enterprise",
+      "b2b",
+      "it services",
+      "cybersecurity",
+      "security",
+      "devices",
+      "cloud",
+      "corporate"
+    ],
+    "pattern": "enterprise-solutions-page",
+    "palette": "clean-blue",
+    "typography": "inter-clean",
+    "sections": [
+      "nav-sticky-tabs",
+      "subnav-anchor",
+      "hero-split-mockup",
+      "logos-marquee",
+      "feature-accordion-media",
+      "cards-bento",
+      "stats-band",
+      "testimonials-tabs-stats",
+      "faq-accordion",
+      "lead-form",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Contact sales",
+    "ctaSecondary": "See solutions"
+  },
+  {
+    "id": "education",
+    "name": "School / university / academy",
+    "keywords": [
+      "education",
+      "school",
+      "college",
+      "university",
+      "academy",
+      "courses",
+      "training",
+      "coaching",
+      "students",
+      "tuition"
+    ],
+    "pattern": "audience-router-page",
+    "palette": "care-indigo",
+    "typography": "sourcesans-care",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-photo-mosaic",
+      "cards-audience-split",
+      "feature-zigzag",
+      "testimonials-tabs-stats",
+      "resources-updates",
+      "cards-values",
+      "faq-accordion",
+      "lead-form",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Apply now",
+    "ctaSecondary": "See programs"
+  },
+  {
+    "id": "directory-listing",
+    "name": "Directory / listing / marketplace for businesses",
+    "keywords": [
+      "directory",
+      "listing",
+      "marketplace",
+      "claim",
+      "reviews",
+      "bookings platform",
+      "find businesses"
+    ],
+    "pattern": "local-business-page",
+    "palette": "local-green",
+    "typography": "figtree-local",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-search",
+      "cards-audience-split",
+      "feature-zigzag",
+      "stats-band",
+      "testimonials-carousel",
+      "steps-numbered",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Claim your listing",
+    "ctaSecondary": "See how it works"
+  },
+  {
+    "id": "publisher-monetize",
+    "name": "Publisher / creator monetization",
+    "keywords": [
+      "publisher",
+      "monetize",
+      "monetization",
+      "adsense",
+      "creator",
+      "earnings",
+      "affiliate",
+      "blogger",
+      "revenue"
+    ],
+    "pattern": "self-serve-monetize-page",
+    "palette": "clean-blue",
+    "typography": "outfit-inter-product",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-split-mockup",
+      "steps-numbered",
+      "cards-values",
+      "calculator-estimate",
+      "testimonials-tabs-stats",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Sign up",
+    "ctaSecondary": "Estimate earnings"
+  },
+  {
+    "id": "team-software",
+    "name": "Team / collaboration software with pricing",
+    "keywords": [
+      "collaboration",
+      "team",
+      "workspace",
+      "chat",
+      "productivity",
+      "subscription",
+      "pricing",
+      "project management"
+    ],
+    "pattern": "self-serve-monetize-page",
+    "palette": "builder-violet",
+    "typography": "jakarta-friendly",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-split-mockup",
+      "logos-marquee",
+      "feature-accordion-media",
+      "cards-bento",
+      "resources-updates",
+      "stats-band",
+      "pricing-tiers",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Get started",
+    "ctaSecondary": "Request a demo"
+  },
+  {
+    "id": "ads-campaign",
+    "name": "Advertising platform / ads campaign offer",
+    "keywords": [
+      "advertise",
+      "advertising",
+      "ad platform",
+      "promotion",
+      "ad credit",
+      "social ads",
+      "campaigns",
+      "reach"
+    ],
+    "pattern": "product-platform-page",
+    "palette": "clean-blue",
+    "typography": "outfit-inter-product",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-split-mockup",
+      "logos-marquee",
+      "tabs-chip-switcher",
+      "gallery-filter",
+      "offers-picker",
+      "steps-numbered",
+      "testimonials-tabs-stats",
+      "support-band",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Create an ad",
+    "ctaSecondary": "Talk to an expert"
   }
 ]

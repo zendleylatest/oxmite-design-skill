@@ -9,7 +9,7 @@
       "name": "oxmite-design",
       "source": "./",
       "description": "Oxmite house-style landing pages: palettes, font pairings, section templates and a Node CLI that builds a Tailwind index.html.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "design"
     }
   ]

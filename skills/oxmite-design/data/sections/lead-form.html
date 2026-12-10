@@ -1,0 +1,20 @@
+<section id="start" class="py-20 lg:py-28 bg-surface scroll-mt-20">
+  <div class="max-w-6xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-12">
+    <div>
+      <h2 class="text-4xl lg:text-[56px] leading-[1.08] font-medium tracking-[-0.03em]">[Talk to us about your project]</h2>
+      <p class="mt-5 text-lg text-slate-600">[What happens after they send the form, and how soon.]</p>
+    </div>
+    <!-- Set action to the client's real form endpoint before publishing. -->
+    <form action="#" method="post" class="rounded-[32px] bg-white p-6 lg:p-10 grid sm:grid-cols-2 gap-5">
+      <fieldset class="sm:col-span-2 flex flex-wrap gap-x-6 gap-y-2"><legend class="font-medium mb-2">I am a</legend>
+        <label class="inline-flex items-center gap-2 min-h-[44px]"><input type="radio" name="segment" value="small" checked class="w-5 h-5 accent-brand-600">[Small business]</label>
+        <label class="inline-flex items-center gap-2 min-h-[44px]"><input type="radio" name="segment" value="large" class="w-5 h-5 accent-brand-600">[Larger company]</label>
+      </fieldset>
+      <label class="block">Name<input name="name" required autocomplete="name" class="mt-2 w-full h-12 rounded-xl border border-slate-300 px-4"></label>
+      <label class="block">Phone<input name="phone" type="tel" required autocomplete="tel" class="mt-2 w-full h-12 rounded-xl border border-slate-300 px-4"></label>
+      <label class="block sm:col-span-2">Email<input name="email" type="email" required autocomplete="email" class="mt-2 w-full h-12 rounded-xl border border-slate-300 px-4"></label>
+      <label class="block sm:col-span-2">How can we help?<textarea name="message" rows="4" class="mt-2 w-full rounded-xl border border-slate-300 px-4 py-3"></textarea></label>
+      <button type="submit" class="sm:col-span-2 inline-flex items-center justify-center h-12 px-7 rounded-full bg-brand-600 text-white font-medium hover:bg-brand-700">{{CTA_PRIMARY}}</button>
+    </form>
+  </div>
+</section>

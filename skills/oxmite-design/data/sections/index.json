@@ -392,5 +392,235 @@
     ],
     "notes": "From biztools-original.html (section 12)",
     "source": "oxmite-ingested"
+  },
+  {
+    "id": "subnav-anchor",
+    "type": "subnav",
+    "file": "subnav-anchor.html",
+    "tags": [
+      "subnav",
+      "anchor",
+      "enterprise",
+      "long page"
+    ],
+    "notes": "Row of in-page anchor pills (Features, Solutions, Pricing, Stories, FAQ). Put right after the nav; remove links whose section is not on the page.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "hero-search",
+    "type": "hero",
+    "file": "hero-search.html",
+    "tags": [
+      "search",
+      "claim",
+      "listing",
+      "local",
+      "directory",
+      "dark"
+    ],
+    "notes": "Dark centered H1 with a big search field + button (find/claim your business) and 2 real stats.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "hero-photo-mosaic",
+    "type": "hero",
+    "file": "hero-photo-mosaic.html",
+    "tags": [
+      "photos",
+      "mosaic",
+      "education",
+      "healthcare",
+      "people",
+      "centered"
+    ],
+    "notes": "Very large centered H1 + 2 buttons over a staggered 4-photo mosaic.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "logos-marquee",
+    "type": "logos",
+    "file": "logos-marquee.html",
+    "tags": [
+      "logos",
+      "marquee",
+      "scrolling",
+      "trust"
+    ],
+    "notes": "Auto-scrolling logo strip with Pause/Play; wraps into a static grid under reduced motion.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "cards-audience-split",
+    "type": "cards",
+    "file": "cards-audience-split.html",
+    "tags": [
+      "audience",
+      "segments",
+      "two up",
+      "small business",
+      "enterprise",
+      "chooser"
+    ],
+    "notes": "Two large photo cards that route visitors by audience, each with its own button.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "cards-bento",
+    "type": "cards",
+    "file": "cards-bento.html",
+    "tags": [
+      "bento",
+      "grid",
+      "features",
+      "products",
+      "suite"
+    ],
+    "notes": "Bento feature grid: 1 large mockup card, 1 dark wide card, 5 small tiles.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "cards-values",
+    "type": "cards",
+    "file": "cards-values.html",
+    "tags": [
+      "values",
+      "privacy",
+      "trust",
+      "icons",
+      "three column"
+    ],
+    "notes": "Quiet 3-column icon row for values or guarantees.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "feature-accordion-media",
+    "type": "feature",
+    "file": "feature-accordion-media.html",
+    "tags": [
+      "accordion",
+      "vertical tabs",
+      "screenshot",
+      "enterprise",
+      "interactive"
+    ],
+    "notes": "Vertical list of 4 features on the left; selecting one swaps the screenshot on the right.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "gallery-filter",
+    "type": "gallery",
+    "file": "gallery-filter.html",
+    "tags": [
+      "gallery",
+      "portfolio",
+      "work",
+      "filter",
+      "case studies",
+      "creative",
+      "agency"
+    ],
+    "notes": "Category filter chips over a 3-up work/case-study grid.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "stats-band",
+    "type": "stats",
+    "file": "stats-band.html",
+    "tags": [
+      "stats",
+      "numbers",
+      "proof",
+      "dark",
+      "band"
+    ],
+    "notes": "Dark band with 4 big numbers and a source line. Real figures only.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "testimonials-tabs-stats",
+    "type": "testimonials",
+    "file": "testimonials-tabs-stats.html",
+    "tags": [
+      "testimonials",
+      "segments",
+      "tabs",
+      "stats",
+      "case study"
+    ],
+    "notes": "Segment tabs; each panel has photo, quote, attribution and 3 result stats.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "pricing-tiers",
+    "type": "pricing",
+    "file": "pricing-tiers.html",
+    "tags": [
+      "pricing",
+      "plans",
+      "tiers",
+      "monthly",
+      "yearly",
+      "subscription"
+    ],
+    "notes": "Monthly/Yearly toggle with 3 plan cards, middle one marked Recommended.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "calculator-estimate",
+    "type": "calculator",
+    "file": "calculator-estimate.html",
+    "tags": [
+      "calculator",
+      "estimate",
+      "earnings",
+      "quote",
+      "slider",
+      "roi"
+    ],
+    "notes": "Category dropdown + quantity slider with a live estimate. Set real rates in the option values.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "offers-picker",
+    "type": "offers",
+    "file": "offers-picker.html",
+    "tags": [
+      "offer",
+      "promo",
+      "radio cards",
+      "discount",
+      "campaign"
+    ],
+    "notes": "3 selectable offer cards (radio) with one claim button and terms line.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "resources-updates",
+    "type": "resources",
+    "file": "resources-updates.html",
+    "tags": [
+      "news",
+      "updates",
+      "blog",
+      "events",
+      "cards"
+    ],
+    "notes": "'What is new' row: 3 image cards with a type tag and link.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "lead-form",
+    "type": "cta",
+    "file": "lead-form.html",
+    "tags": [
+      "form",
+      "lead generation",
+      "contact",
+      "quote request",
+      "enterprise",
+      "sales"
+    ],
+    "notes": "Split closing section with a lead form (segment, name, phone, email, message). id=start, so use it INSTEAD of cta-final.",
+    "source": "pattern-study"
   }
 ]
