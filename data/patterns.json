@@ -1,0 +1,67 @@
+[
+  {
+    "id": "product-platform-page",
+    "name": "Product platform marketing page",
+    "tags": ["saas", "ads", "platform", "product", "tool", "google-style", "enterprise", "clean"],
+    "inspiredBy": "Study of large product-platform marketing pages (patterns only, no code/brand copied)",
+    "sectionOrder": ["nav", "banner?", "hero", "tabs", "feature", "statement", "steps", "testimonials", "support?", "faq", "cta", "footer"],
+    "principles": [
+      "One H1 in the hero; every section opens with an H2; cards and FAQ items use H3.",
+      "Sentence-case headings, no eyebrows needed. Let size and whitespace carry hierarchy.",
+      "One primary action repeated everywhere (nav, hero, steps, footer) with the SAME label, e.g. 'Start now'.",
+      "Secondary actions are text links with an arrow, or outlined buttons — never a second filled color.",
+      "Show the product: UI mockups and short looping videos beat abstract illustrations.",
+      "Every autoplaying video/animation has a visible play/pause control and stops under prefers-reduced-motion.",
+      "Use tabs to let visitors self-segment (by goal, industry or channel) instead of stacking every variant.",
+      "Generous vertical rhythm: 96–128px between sections on desktop, 64px on mobile.",
+      "Alternate white and a very light neutral surface between sections; never more than two backgrounds.",
+      "Testimonials lead with a photo and a concrete result; add a small disclaimer line when results vary.",
+      "FAQ is an accordion with an 'Expand all / Collapse all' control when there are 5+ items.",
+      "Footer: social row, 4 link columns, legal row, locale picker, and the primary CTA one last time."
+    ]
+  },
+  {
+    "id": "local-business-page",
+    "name": "Local business / profile page",
+    "tags": ["local", "maps", "store", "restaurant", "salon", "clinic", "small business", "profile"],
+    "inspiredBy": "Study of local-business profile product pages (patterns only)",
+    "sectionOrder": ["nav", "hero", "feature", "tabs", "cards", "testimonials", "steps", "faq", "cta", "footer"],
+    "principles": [
+      "Hero promise is concrete and benefit-first (what the customer gets, and that it is easy/free/fast).",
+      "Show a realistic listing or page mockup next to a 3-item feature list; selecting a feature swaps the mockup.",
+      "Segment by business type with icon tabs (Retail / Services / Restaurants); each tab shows 3 cards + a testimonial.",
+      "Close with a '3 simple steps' block: centered H2, 3 icon cards (e.g. Create, Personalise, Grow), primary CTA.",
+      "Testimonials name the person, business and city for local credibility."
+    ]
+  },
+  {
+    "id": "commerce-channel-page",
+    "name": "Commerce / multi-channel page",
+    "tags": ["ecommerce", "merchant", "shop", "seller", "catalog", "channels", "integrations"],
+    "inspiredBy": "Study of merchant / product-feed marketing pages (patterns only)",
+    "sectionOrder": ["nav", "hero", "tabs", "feature", "statement", "steps", "logos", "cards", "testimonials", "resources", "faq", "cta", "footer"],
+    "principles": [
+      "Centered hero + wide looping product video directly below.",
+      "Channel chips (icon + label) switch a stack of text+mockup blocks — one per channel.",
+      "A centered trust statement with a single text link breaks up long feature runs.",
+      "4 how-it-works cards (thumbnail, H3, one sentence) in a 4-up or 2x2 grid.",
+      "Integrations as a quiet logo strip with one sentence of context.",
+      "Testimonials can lead with a big stat headline; always pair with a disclaimer.",
+      "Resources: 3 article rows with 'Read this article' arrow links before the FAQ."
+    ]
+  },
+  {
+    "id": "conversion-landing-page",
+    "name": "Single-offer conversion landing page",
+    "tags": ["landing", "campaign", "offer", "lead generation", "ads traffic", "builder", "no-code"],
+    "inspiredBy": "Oxmite BizTools redesign",
+    "sectionOrder": ["nav", "hero", "logos?", "steps", "feature", "statement", "cards", "compare?", "faq", "cta", "footer"],
+    "principles": [
+      "H1 contains the primary SEO keyword; supporting rotating word is optional and must respect reduced motion.",
+      "Hero has a real product mockup, 2 CTAs (filled primary + outlined secondary) and 3–4 check-mark trust bullets.",
+      "Bento feature grid: 2 large cards + 4–5 small ones; one dark card for emphasis.",
+      "Comparison table highlights our column; the table scrolls horizontally on phones.",
+      "No invented stats, logos or testimonials — use [PLACEHOLDER] until real ones exist."
+    ]
+  }
+]

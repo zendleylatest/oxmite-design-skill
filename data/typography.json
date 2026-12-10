@@ -1,0 +1,111 @@
+[
+  {
+    "id": "outfit-inter-product",
+    "name": "Outfit + Inter — big-platform product look",
+    "heading": "Outfit",
+    "body": "Inter",
+    "weights": "400;500;600;700",
+    "tags": [
+      "saas",
+      "product",
+      "ads",
+      "platform",
+      "clean",
+      "default",
+      "google-style",
+      "commerce",
+      "agency"
+    ],
+    "notes": "Geometric display headings at weight 500 (large, tight tracking) over neutral Inter body. Closest open-source match to the big product-platform marketing look."
+  },
+  {
+    "id": "inter-clean",
+    "name": "Inter — clean product",
+    "heading": "Inter",
+    "body": "Inter",
+    "weights": "400;500;600;700",
+    "tags": [
+      "saas",
+      "product",
+      "ads",
+      "clean",
+      "default",
+      "corporate"
+    ],
+    "notes": "Neutral, very legible. Headings 600–700, tight tracking. Closest open-source feel to big-platform marketing pages."
+  },
+  {
+    "id": "jakarta-friendly",
+    "name": "Plus Jakarta Sans — friendly SaaS",
+    "heading": "Plus Jakarta Sans",
+    "body": "Plus Jakarta Sans",
+    "weights": "400;500;600;700;800",
+    "tags": [
+      "builder",
+      "no-code",
+      "startup",
+      "friendly",
+      "small business"
+    ],
+    "notes": "Used on BizTools. Slightly rounder and warmer than Inter."
+  },
+  {
+    "id": "figtree-local",
+    "name": "Figtree — approachable local",
+    "heading": "Figtree",
+    "body": "Figtree",
+    "weights": "400;500;600;700;800",
+    "tags": [
+      "local",
+      "restaurant",
+      "cafe",
+      "retail",
+      "bakery",
+      "friendly"
+    ],
+    "notes": "Geometric and warm; good for neighbourhood businesses."
+  },
+  {
+    "id": "dmsans-commerce",
+    "name": "DM Sans — commerce",
+    "heading": "DM Sans",
+    "body": "DM Sans",
+    "weights": "400;500;600;700",
+    "tags": [
+      "ecommerce",
+      "merchant",
+      "shop",
+      "retail"
+    ],
+    "notes": "Compact; fits product grids and price labels well."
+  },
+  {
+    "id": "outfit-dmsans-beauty",
+    "name": "Outfit + DM Sans — boutique",
+    "heading": "Outfit",
+    "body": "DM Sans",
+    "weights": "400;500;600;700",
+    "tags": [
+      "salon",
+      "beauty",
+      "fashion",
+      "spa"
+    ],
+    "notes": "Elegant geometric display over a quiet body face."
+  },
+  {
+    "id": "sourcesans-care",
+    "name": "Source Sans 3 — care",
+    "heading": "Source Sans 3",
+    "body": "Source Sans 3",
+    "weights": "400;500;600;700",
+    "tags": [
+      "clinic",
+      "medical",
+      "health",
+      "government",
+      "accessible"
+    ],
+    "notes": "Highly readable at small sizes; trustworthy tone."
+  }
+]

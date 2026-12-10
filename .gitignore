@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+dist/
+
+# Third-party reference screenshots (Google pages) - keep local, do not publish
+examples/references/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and env
+*.log
+npm-debug.log*
+.env
+.env.*
+
+# Archives
+*.zip
+*.skill

@@ -1,0 +1,396 @@
+[
+  {
+    "id": "nav-sticky-tabs",
+    "type": "nav",
+    "file": "nav-sticky-tabs.html",
+    "tags": [
+      "sticky",
+      "header",
+      "pill buttons"
+    ],
+    "notes": "Sticky white header: brand, text links, outlined 'Sign in' pill + filled primary pill. Opens <main>; must be first.",
+    "source": "oxmite"
+  },
+  {
+    "id": "banner-offer",
+    "type": "banner",
+    "file": "banner-offer.html",
+    "tags": [
+      "offer",
+      "promo",
+      "banner"
+    ],
+    "notes": "Rounded tinted offer strip with icon circle, bold offer line and 'Claim offer' with arrow circle.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "hero-centered-media",
+    "type": "hero",
+    "file": "hero-centered-media.html",
+    "tags": [
+      "centered",
+      "media",
+      "mockup",
+      "local",
+      "listing",
+      "video"
+    ],
+    "notes": "Huge centered H1 + 2 pill buttons, then a wide 48px-rounded media stage with a phone/listing mockup and pause button.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "hero-split-mockup",
+    "type": "hero",
+    "file": "hero-split-mockup.html",
+    "tags": [
+      "split",
+      "mockup",
+      "saas",
+      "product ui",
+      "commerce"
+    ],
+    "notes": "Huge H1 left with 2 pill buttons; right a 48px-rounded colored panel with a phone search-results mockup and pause button.",
+    "source": "oxmite"
+  },
+  {
+    "id": "tabs-chip-switcher",
+    "type": "tabs",
+    "file": "tabs-chip-switcher.html",
+    "tags": [
+      "tabs",
+      "segmented",
+      "goals",
+      "channels",
+      "interactive"
+    ],
+    "notes": "Centered H2 + grey segmented pill control (white active pill); each panel = big H3 + button left, colored 48px panel with mockup right.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "feature-zigzag",
+    "type": "feature",
+    "file": "feature-zigzag.html",
+    "tags": [
+      "alternating",
+      "zigzag",
+      "features",
+      "chart",
+      "diagram"
+    ],
+    "notes": "Alternating rows: rounded mockup panel (diagram/chart) + big H2, text, filled + outlined pill buttons.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "feature-list-showcase",
+    "type": "feature",
+    "file": "feature-list-showcase.html",
+    "tags": [
+      "carousel",
+      "cards",
+      "pastel",
+      "feature",
+      "showcase",
+      "mockup"
+    ],
+    "notes": "Centered H2, then a swipeable row of big pastel cards (blue/yellow/green), each with title + text and a white UI mockup; chevrons + progress.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "cards-3up",
+    "type": "cards",
+    "file": "cards-3up.html",
+    "tags": [
+      "cards",
+      "dark",
+      "pastel",
+      "use cases",
+      "segments",
+      "grid"
+    ],
+    "notes": "Dark band: centered H2 + button, then 3 tall pastel cards with titles and mini UI mockups.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "steps-numbered",
+    "type": "steps",
+    "file": "steps-numbered.html",
+    "tags": [
+      "steps",
+      "how it works",
+      "numbers",
+      "process"
+    ],
+    "notes": "Grey band: centered H2 + button, 3 steps with big green number shapes (blob, circle, square).",
+    "source": "pattern-study"
+  },
+  {
+    "id": "statement-centered",
+    "type": "statement",
+    "file": "statement-centered.html",
+    "tags": [
+      "statement",
+      "trust",
+      "band",
+      "pill"
+    ],
+    "notes": "Brand-color band holding a white pill-shaped container with a centered H2 and one sentence.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "logos-integrations",
+    "type": "logos",
+    "file": "logos-integrations.html",
+    "tags": [
+      "logos",
+      "integrations",
+      "partners"
+    ],
+    "notes": "Split: H2 + text left, stack of outlined rounded partner tiles right.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "testimonials-carousel",
+    "type": "testimonials",
+    "file": "testimonials-carousel.html",
+    "tags": [
+      "testimonials",
+      "stories",
+      "dark",
+      "slides",
+      "stats"
+    ],
+    "notes": "Dark band: centered H2, big rounded photo + 2 pill photos, stat chip, large quote, name, story button, prev/next slides, disclaimer.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "resources-list",
+    "type": "resources",
+    "file": "resources-list.html",
+    "tags": [
+      "resources",
+      "articles",
+      "cards"
+    ],
+    "notes": "3 outlined rounded cards with an article title and 'Read this article' link.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "support-band",
+    "type": "support",
+    "file": "support-band.html",
+    "tags": [
+      "support",
+      "chat",
+      "contact",
+      "band"
+    ],
+    "notes": "Brand band with a big white rounded container: icon, H2 with brand-colored words, chip buttons (chat / call / schedule).",
+    "source": "pattern-study"
+  },
+  {
+    "id": "faq-accordion",
+    "type": "faq",
+    "file": "faq-accordion.html",
+    "tags": [
+      "faq",
+      "accordion",
+      "pill",
+      "expand all"
+    ],
+    "notes": "Centered H2, 'Expand all' link, pill-outlined <details> rows with + icon.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "cta-final",
+    "type": "cta",
+    "file": "cta-final.html",
+    "tags": [
+      "cta",
+      "closing",
+      "pill"
+    ],
+    "notes": "Light-grey pill-shaped container with centered closing H2, one line and the primary button. id=start.",
+    "source": "oxmite"
+  },
+  {
+    "id": "footer-columns",
+    "type": "footer",
+    "file": "footer-columns.html",
+    "tags": [
+      "footer",
+      "social",
+      "links",
+      "locale"
+    ],
+    "notes": "Closes <main>. Light grey: Follow us icons, 4 link columns, legal row with brand + language select.",
+    "source": "pattern-study"
+  },
+  {
+    "id": "biztools-nav",
+    "type": "nav",
+    "file": "biztools-nav.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html (section 1)",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-hero",
+    "type": "hero",
+    "file": "biztools-hero.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html: \"Website builder for small business, made for your business.\"",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-logos",
+    "type": "logos",
+    "file": "biztools-logos.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html (section 3)",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-steps",
+    "type": "steps",
+    "file": "biztools-steps.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html: \"Live in three easy steps\"",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-cards",
+    "type": "cards",
+    "file": "biztools-cards.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html: \"Everything a small business page needs — already built in\"",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-feature",
+    "type": "feature",
+    "file": "biztools-feature.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html: \"Test your idea before you spend on a full website\"",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-feature-2",
+    "type": "feature",
+    "file": "biztools-feature-2.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html: \"Whether you run one shop or manage many clients\"",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-cards-2",
+    "type": "cards",
+    "file": "biztools-cards-2.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html: \"A focused page for every kind of business\"",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-compare",
+    "type": "compare",
+    "file": "biztools-compare.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html: \"BizTools vs. building from scratch\"",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-faq",
+    "type": "faq",
+    "file": "biztools-faq.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html: \"Questions, answered\"",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-cta",
+    "type": "cta",
+    "file": "biztools-cta.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html: \"Build a business website you can launch with confidence\"",
+    "source": "oxmite-ingested"
+  },
+  {
+    "id": "biztools-footer",
+    "type": "footer",
+    "file": "biztools-footer.html",
+    "tags": [
+      "builder",
+      "no-code",
+      "violet",
+      "bento",
+      "biztools"
+    ],
+    "notes": "From biztools-original.html (section 12)",
+    "source": "oxmite-ingested"
+  }
+]

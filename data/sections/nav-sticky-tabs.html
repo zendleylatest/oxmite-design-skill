@@ -1,0 +1,33 @@
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
+  <nav class="max-w-[1360px] mx-auto px-5 lg:px-10 h-[68px] flex items-center justify-between gap-6" aria-label="Main">
+    <div class="flex items-center gap-8">
+      <a href="#" class="flex items-center gap-2.5 text-xl font-medium tracking-tight text-ink">
+        <span class="w-8 h-8 rounded-full bg-brand-600 grid place-items-center text-white text-sm font-semibold" aria-hidden="true">{{BRAND_INITIAL}}</span>
+        {{BRAND}}
+      </a>
+      <ul class="hidden lg:flex items-center gap-6 text-[15px] text-slate-600">
+        <li><a href="#features" class="hover:text-ink">Features</a></li>
+        <li><a href="#how" class="hover:text-ink">How it works</a></li>
+        <li><a href="#stories" class="hover:text-ink">Stories</a></li>
+        <li><a href="#faq" class="hover:text-ink">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="#" class="inline-flex items-center h-11 px-6 rounded-full border border-slate-300 text-[15px] font-medium text-brand-700 hover:bg-brand-50">Sign in</a>
+      <a href="#start" class="inline-flex items-center h-11 px-6 rounded-full bg-brand-600 text-white text-[15px] font-medium hover:bg-brand-700 transition-colors">{{CTA_PRIMARY}}</a>
+    </div>
+    <button data-oxd-menu-btn class="lg:hidden w-11 h-11 grid place-items-center rounded-full hover:bg-slate-100" aria-label="Open menu" aria-expanded="false" aria-controls="oxd-mobile-menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </nav>
+  <div id="oxd-mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+    <ul class="px-5 py-4 flex flex-col gap-1 text-base">
+      <li><a href="#features" class="block py-3 px-3 rounded-xl hover:bg-slate-50">Features</a></li>
+      <li><a href="#how" class="block py-3 px-3 rounded-xl hover:bg-slate-50">How it works</a></li>
+      <li><a href="#stories" class="block py-3 px-3 rounded-xl hover:bg-slate-50">Stories</a></li>
+      <li><a href="#faq" class="block py-3 px-3 rounded-xl hover:bg-slate-50">FAQ</a></li>
+      <li class="pt-2 grid grid-cols-2 gap-2"><a href="#" class="text-center py-3 rounded-full border border-slate-300 font-medium text-brand-700">Sign in</a><a href="#start" class="text-center py-3 rounded-full bg-brand-600 text-white font-medium">{{CTA_PRIMARY}}</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">

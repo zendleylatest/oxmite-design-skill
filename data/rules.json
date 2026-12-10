@@ -1,0 +1,33 @@
+{
+  "checklist": [
+    { "id": "one-h1", "severity": "critical", "rule": "Exactly one <h1>, in the hero, containing the page's primary keyword." },
+    { "id": "heading-order", "severity": "high", "rule": "H2 opens every section; H3 for cards and FAQ items. Never skip levels." },
+    { "id": "one-primary-cta", "severity": "high", "rule": "One primary CTA label, repeated identically in nav, hero, steps, final CTA and footer." },
+    { "id": "contrast", "severity": "critical", "rule": "Body text ≥ 4.5:1, large text ≥ 3:1. Check white text on brand-600/700 buttons." },
+    { "id": "touch-targets", "severity": "critical", "rule": "Buttons, tabs and icon controls are at least 44×44px." },
+    { "id": "focus", "severity": "critical", "rule": "Visible focus ring on every link, button and tab. Never remove outlines without a replacement." },
+    { "id": "real-elements", "severity": "critical", "rule": "Use <button>, <a href>, <details>, role=tablist/tab/tabpanel. No clickable divs." },
+    { "id": "icon-labels", "severity": "high", "rule": "Icon-only buttons (carousel chevrons, play/pause, menu) have aria-label. Decorative SVG gets aria-hidden=true." },
+    { "id": "motion", "severity": "high", "rule": "Autoplay video/animation has a pause control and is disabled under prefers-reduced-motion." },
+    { "id": "no-emoji-icons", "severity": "medium", "rule": "Inline stroke SVG icons only. No emoji as icons." },
+    { "id": "no-fake-proof", "severity": "critical", "rule": "No invented stats, client logos, testimonials or prices. Use [PLACEHOLDER] text until real content exists." },
+    { "id": "responsive", "severity": "high", "rule": "Works at 360px wide: no horizontal scroll (except inside table wrappers), nav collapses, grids stack." },
+    { "id": "seo-meta", "severity": "high", "rule": "<title>, meta description, Open Graph tags and JSON-LD structured data present." },
+    { "id": "media-space", "severity": "medium", "rule": "Every image/video box reserves its size (aspect-ratio or width/height) to avoid layout shift." },
+    { "id": "no-third-party-brand", "severity": "critical", "rule": "Never copy another company's logo, trademarked fonts, copy or code. Reference sites inform patterns only." },
+    { "id": "production-css", "severity": "medium", "rule": "Tailwind CDN is for previews. For production, compile Tailwind to a CSS file." }
+  ],
+  "spacing": {
+    "sectionY": "py-20 lg:py-28",
+    "container": "max-w-7xl mx-auto px-5 lg:px-8",
+    "cardRadius": "rounded-3xl",
+    "buttonRadius": "rounded-full"
+  },
+  "type": {
+    "h1": "text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight",
+    "h2": "text-3xl lg:text-5xl font-semibold tracking-tight",
+    "h3": "text-xl font-semibold",
+    "lead": "text-lg lg:text-xl text-slate-600",
+    "body": "text-base text-slate-600 leading-relaxed"
+  }
+}

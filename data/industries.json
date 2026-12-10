@@ -1,0 +1,223 @@
+[
+  {
+    "id": "saas-platform",
+    "name": "SaaS / software platform",
+    "keywords": [
+      "saas",
+      "software",
+      "platform",
+      "app",
+      "tool",
+      "ads",
+      "marketing",
+      "crm",
+      "automation",
+      "ai"
+    ],
+    "pattern": "product-platform-page",
+    "palette": "clean-blue",
+    "typography": "outfit-inter-product",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-split-mockup",
+      "tabs-chip-switcher",
+      "feature-zigzag",
+      "statement-centered",
+      "steps-numbered",
+      "testimonials-carousel",
+      "support-band",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Start now",
+    "ctaSecondary": "Talk to an expert"
+  },
+  {
+    "id": "website-builder",
+    "name": "Website / landing page builder",
+    "keywords": [
+      "website builder",
+      "landing page",
+      "no-code",
+      "builder",
+      "page",
+      "small business website"
+    ],
+    "pattern": "conversion-landing-page",
+    "palette": "builder-violet",
+    "typography": "jakarta-friendly",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-split-mockup",
+      "logos-integrations",
+      "steps-numbered",
+      "feature-list-showcase",
+      "cards-3up",
+      "statement-centered",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Create your page",
+    "ctaSecondary": "See how it works"
+  },
+  {
+    "id": "local-business",
+    "name": "Local business (bakery, café, restaurant, shop)",
+    "keywords": [
+      "bakery",
+      "cafe",
+      "café",
+      "restaurant",
+      "shop",
+      "store",
+      "local",
+      "grocery",
+      "food"
+    ],
+    "pattern": "local-business-page",
+    "palette": "local-green",
+    "typography": "figtree-local",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-centered-media",
+      "feature-list-showcase",
+      "tabs-chip-switcher",
+      "cards-3up",
+      "testimonials-carousel",
+      "steps-numbered",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Order now",
+    "ctaSecondary": "View menu"
+  },
+  {
+    "id": "ecommerce",
+    "name": "E-commerce / online seller",
+    "keywords": [
+      "ecommerce",
+      "e-commerce",
+      "online store",
+      "merchant",
+      "seller",
+      "products",
+      "shopify",
+      "catalog"
+    ],
+    "pattern": "commerce-channel-page",
+    "palette": "commerce-teal",
+    "typography": "outfit-inter-product",
+    "sections": [
+      "nav-sticky-tabs",
+      "banner-offer",
+      "hero-centered-media",
+      "tabs-chip-switcher",
+      "feature-zigzag",
+      "statement-centered",
+      "steps-numbered",
+      "logos-integrations",
+      "testimonials-carousel",
+      "resources-list",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Create your account",
+    "ctaSecondary": "View how it works"
+  },
+  {
+    "id": "clinic",
+    "name": "Clinic / healthcare",
+    "keywords": [
+      "clinic",
+      "medical",
+      "doctor",
+      "dental",
+      "health",
+      "hospital",
+      "physio",
+      "pharmacy"
+    ],
+    "pattern": "local-business-page",
+    "palette": "care-indigo",
+    "typography": "sourcesans-care",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-split-mockup",
+      "cards-3up",
+      "feature-zigzag",
+      "steps-numbered",
+      "testimonials-carousel",
+      "support-band",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Book an appointment",
+    "ctaSecondary": "Call the clinic"
+  },
+  {
+    "id": "salon",
+    "name": "Salon / beauty / spa",
+    "keywords": [
+      "salon",
+      "beauty",
+      "spa",
+      "hair",
+      "nails",
+      "makeup",
+      "boutique",
+      "bridal"
+    ],
+    "pattern": "local-business-page",
+    "palette": "beauty-rose",
+    "typography": "outfit-dmsans-beauty",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-centered-media",
+      "cards-3up",
+      "feature-zigzag",
+      "testimonials-carousel",
+      "steps-numbered",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Book now",
+    "ctaSecondary": "See services"
+  },
+  {
+    "id": "agency",
+    "name": "Agency / services",
+    "keywords": [
+      "agency",
+      "services",
+      "consulting",
+      "freelancer",
+      "studio",
+      "development",
+      "marketing agency"
+    ],
+    "pattern": "product-platform-page",
+    "palette": "clean-blue",
+    "typography": "outfit-inter-product",
+    "sections": [
+      "nav-sticky-tabs",
+      "hero-split-mockup",
+      "logos-integrations",
+      "tabs-chip-switcher",
+      "feature-zigzag",
+      "cards-3up",
+      "testimonials-carousel",
+      "support-band",
+      "faq-accordion",
+      "cta-final",
+      "footer-columns"
+    ],
+    "ctaPrimary": "Book a discovery call",
+    "ctaSecondary": "See our work"
+  }
+]

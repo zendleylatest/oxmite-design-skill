@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{{FONT_LINK}}
+<!-- Tailwind CDN = preview only. For production compile Tailwind to CSS (see README). -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {{TAILWIND_CONFIG}};
+</script>
+<style>
+  body { -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: {{HEADING_FONT}}; }
+  [hidden] { display: none !important; }
+  details > summary { list-style: none; } details > summary::-webkit-details-marker { display: none; }
+  details[open] .oxd-faq-icon { transform: rotate(45deg); }
+  [data-oxd-track] { scrollbar-width: none; } [data-oxd-track]::-webkit-scrollbar { display: none; }
+  :focus-visible { outline: 3px solid var(--oxd-ring, #3369EE); outline-offset: 2px; border-radius: 6px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"{{TITLE}}","description":"{{DESCRIPTION}}","publisher":{"@type":"Organization","name":"{{BRAND}}"}}
+</script>
+</head>
+<body class="bg-white font-sans text-ink">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow">Skip to content</a>
+{{BODY}}
+<script>
+/* oxmite-design runtime: tabs, carousels, FAQ expand-all, mobile menu, video pause. No dependencies. */
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Mobile menu: <button data-oxd-menu-btn aria-controls="id">
+  document.querySelectorAll('[data-oxd-menu-btn]').forEach(btn => {
+    const menu = document.getElementById(btn.getAttribute('aria-controls'));
+    if (!menu) return;
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); }));
+  });
+
+  // Tabs: [data-oxd-tabs] > [role=tab][aria-controls] + [role=tabpanel]
+  document.querySelectorAll('[data-oxd-tabs]').forEach(root => {
+    const tabs = [...root.querySelectorAll('[role="tab"]')];
+    const select = (tab) => {
+      tabs.forEach(t => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        t.classList.toggle('oxd-tab-active', on);
+        const panel = document.getElementById(t.getAttribute('aria-controls'));
+        if (panel) panel.hidden = !on;
+      });
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => select(t));
+      t.addEventListener('keydown', e => {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        next.focus(); select(next);
+      });
+    });
+    select(tabs.find(t => t.getAttribute('aria-selected') === 'true') || tabs[0]);
+  });
+
+  // Carousel: [data-oxd-carousel] with [data-oxd-track], [data-oxd-prev], [data-oxd-next]
+  document.querySelectorAll('[data-oxd-carousel]').forEach(root => {
+    const track = root.querySelector('[data-oxd-track]');
+    const step = () => (track.firstElementChild?.getBoundingClientRect().width || 320) + 24;
+    root.querySelector('[data-oxd-prev]')?.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' }));
+    root.querySelector('[data-oxd-next]')?.addEventListener('click', () => track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' }));
+  });
+
+  // Slides (one visible at a time): [data-oxd-slides] > [data-oxd-slide] + [data-oxd-prev]/[data-oxd-next]
+  document.querySelectorAll('[data-oxd-slides]').forEach(root => {
+    const slides = [...root.querySelectorAll('[data-oxd-slide]')];
+    let i = 0;
+    const show = (n) => { i = (n + slides.length) % slides.length; slides.forEach((s, k) => s.hidden = k !== i); };
+    root.querySelector('[data-oxd-prev]')?.addEventListener('click', () => show(i - 1));
+    root.querySelector('[data-oxd-next]')?.addEventListener('click', () => show(i + 1));
+  });
+
+  // FAQ expand/collapse all: [data-oxd-faq] with [data-oxd-faq-toggle]
+  document.querySelectorAll('[data-oxd-faq]').forEach(root => {
+    const btn = root.querySelector('[data-oxd-faq-toggle]');
+    const items = [...root.querySelectorAll('details')];
+    btn?.addEventListener('click', () => {
+      const openAll = items.some(d => !d.open);
+      items.forEach(d => d.open = openAll);
+      btn.textContent = openAll ? 'Collapse all' : 'Expand all';
+    });
+  });
+
+  // Video: <video data-oxd-video> + <button data-oxd-video-toggle>
+  document.querySelectorAll('[data-oxd-video-wrap]').forEach(wrap => {
+    const v = wrap.querySelector('video'), b = wrap.querySelector('[data-oxd-video-toggle]');
+    if (!v || !b) return;
+    if (reduce) { v.pause(); v.removeAttribute('autoplay'); }
+    const sync = () => { b.setAttribute('aria-label', v.paused ? 'Play video' : 'Pause video'); b.dataset.state = v.paused ? 'paused' : 'playing'; };
+    b.addEventListener('click', () => { v.paused ? v.play() : v.pause(); sync(); });
+    v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
+  });
+})();
+</script>
+</body>
+</html>

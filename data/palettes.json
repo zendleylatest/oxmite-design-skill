@@ -1,0 +1,184 @@
+[
+  {
+    "id": "clean-blue",
+    "name": "Clean Product Blue",
+    "tags": [
+      "saas",
+      "ads",
+      "marketing",
+      "tools",
+      "trust",
+      "clean",
+      "product",
+      "default"
+    ],
+    "notes": "White canvas, one confident blue, soft grey bands. The calm 'big product platform' feel.",
+    "brand": {
+      "50": "#EEF4FE",
+      "100": "#DDE9FD",
+      "200": "#C2D7FB",
+      "300": "#8AB4F8",
+      "400": "#5E97F6",
+      "500": "#4285F4",
+      "600": "#1A6EE0",
+      "700": "#1558C0",
+      "800": "#174A99",
+      "900": "#173E7A",
+      "950": "#0F2650"
+    },
+    "accent": "#0F9D58",
+    "surface": "#F6F8FB",
+    "ink": "#1F2124"
+  },
+  {
+    "id": "builder-violet",
+    "name": "Builder Violet",
+    "tags": [
+      "no-code",
+      "builder",
+      "ai",
+      "website",
+      "landing",
+      "creative",
+      "startup"
+    ],
+    "notes": "Used on the BizTools redesign. Violet primary, pink accent used sparingly.",
+    "brand": {
+      "50": "#F5F1FF",
+      "100": "#EDE6FF",
+      "200": "#DCD0FC",
+      "300": "#C2AEF8",
+      "400": "#A78BFA",
+      "500": "#8B5CF6",
+      "600": "#7C3AED",
+      "700": "#6D28D9",
+      "800": "#5B21B6",
+      "900": "#3B1782",
+      "950": "#1E1047"
+    },
+    "accent": "#DB2777",
+    "surface": "#F8F7FC",
+    "ink": "#0F172A"
+  },
+  {
+    "id": "local-green",
+    "name": "Local Business Green",
+    "tags": [
+      "local",
+      "maps",
+      "store",
+      "retail",
+      "restaurant",
+      "cafe",
+      "bakery",
+      "grocery",
+      "eco"
+    ],
+    "notes": "Friendly green for local / map / storefront products.",
+    "brand": {
+      "50": "#ECFDF3",
+      "100": "#D1FADF",
+      "200": "#A6F4C5",
+      "300": "#6CE9A6",
+      "400": "#32D583",
+      "500": "#12B76A",
+      "600": "#039855",
+      "700": "#027A48",
+      "800": "#05603A",
+      "900": "#054F31",
+      "950": "#053321"
+    },
+    "accent": "#F79009",
+    "surface": "#F6F8F7",
+    "ink": "#101828"
+  },
+  {
+    "id": "commerce-teal",
+    "name": "Commerce Teal",
+    "tags": [
+      "ecommerce",
+      "merchant",
+      "shop",
+      "online store",
+      "products",
+      "catalog",
+      "seller"
+    ],
+    "notes": "Teal primary with warm orange for deals/offers.",
+    "brand": {
+      "50": "#EFFCFB",
+      "100": "#D6F6F3",
+      "200": "#ADEDE7",
+      "300": "#75DDD5",
+      "400": "#3DC5BD",
+      "500": "#1EA9A3",
+      "600": "#158884",
+      "700": "#156C6A",
+      "800": "#155756",
+      "900": "#154848",
+      "950": "#062A2B"
+    },
+    "accent": "#EA580C",
+    "surface": "#F6F9F9",
+    "ink": "#0F172A"
+  },
+  {
+    "id": "care-indigo",
+    "name": "Care Indigo",
+    "tags": [
+      "clinic",
+      "medical",
+      "health",
+      "dental",
+      "doctor",
+      "pharmacy",
+      "wellness"
+    ],
+    "notes": "Calm indigo + soft rose. Reassuring, not clinical-cold.",
+    "brand": {
+      "50": "#EEF2FF",
+      "100": "#E0E7FF",
+      "200": "#C7D2FE",
+      "300": "#A5B4FC",
+      "400": "#818CF8",
+      "500": "#6366F1",
+      "600": "#4F46E5",
+      "700": "#4338CA",
+      "800": "#3730A3",
+      "900": "#312E81",
+      "950": "#1E1B4B"
+    },
+    "accent": "#E11D48",
+    "surface": "#F7F8FC",
+    "ink": "#0F172A"
+  },
+  {
+    "id": "beauty-rose",
+    "name": "Beauty Rose",
+    "tags": [
+      "salon",
+      "beauty",
+      "spa",
+      "fashion",
+      "boutique",
+      "wedding"
+    ],
+    "notes": "Deep rose primary on warm white.",
+    "brand": {
+      "50": "#FFF1F3",
+      "100": "#FFE4E8",
+      "200": "#FECDD6",
+      "300": "#FDA4B4",
+      "400": "#FB7190",
+      "500": "#F43F6A",
+      "600": "#E11D53",
+      "700": "#BE1245",
+      "800": "#9F1240",
+      "900": "#88133C",
+      "950": "#4C051C"
+    },
+    "accent": "#7C3AED",
+    "surface": "#FBF8F7",
+    "ink": "#1C1917"
+  }
+]

@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Builder for Small Business | BizTools by Oxmite</title>
+<meta name="description" content="Create a business page or landing page in minutes with BizTools — the no-code, AI website builder for small business. Mobile-ready, SEO-ready, publish to your own domain.">
+<meta property="og:title" content="Website Builder for Small Business | BizTools by Oxmite">
+<meta property="og:description" content="No-code + AI landing pages for small businesses. Launch in minutes, turn visitors into inquiries.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
+      colors: {
+        ink: '#0F172A',
+        brand: { 50:'#F5F1FF',100:'#EDE6FF',200:'#DCD0FC',300:'#C2AEF8',400:'#A78BFA',500:'#8B5CF6',600:'#7C3AED',700:'#6D28D9',800:'#5B21B6',900:'#3B1782',950:'#1E1047' },
+        accent: '#DB2777'
+      },
+      boxShadow: { soft: '0 20px 50px -20px rgba(76,29,149,.28)' }
+    }
+  }
+}
+</script>
+<style>
+  body { -webkit-font-smoothing: antialiased; }
+  .dots { background-image: radial-gradient(#E4DCFB 1px, transparent 1px); background-size: 22px 22px; }
+  details > summary { list-style: none; } details > summary::-webkit-details-marker { display: none; }
+  details[open] .faq-icon { transform: rotate(45deg); }
+  .word { display:inline-block; animation: wordIn .45s ease; }
+  @keyframes wordIn { from { opacity:0; transform: translateY(10px); } to { opacity:1; transform:none; } }
+  @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  .floaty { animation: floaty 5s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BizTools","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"No-code and AI website and landing page builder for small businesses.","publisher":{"@type":"Organization","name":"Oxmite Digital Ltd","email":"oxmite@gmail.com","telephone":"+92 343 5006062"}}
+</script>
+</head>
+<body class="bg-white font-sans text-ink">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow">Skip to content</a>
+
+<!-- ================= NAV ================= -->
+<header class="sticky top-0 z-40 bg-white/85 backdrop-blur border-b border-slate-200/70">
+  <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-[72px] flex items-center justify-between" aria-label="Main">
+    <a href="#" class="flex items-center gap-2.5 font-extrabold text-lg text-ink">
+      <span class="w-9 h-9 rounded-xl bg-brand-700 grid place-items-center text-white">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="9" height="7" rx="1.5"/><rect x="16" y="14" width="5" height="7" rx="1.5"/></svg>
+      </span>
+      BizTools <span class="hidden sm:inline text-xs font-semibold text-slate-500 mt-1">by Oxmite</span>
+    </a>
+    <ul class="hidden lg:flex items-center gap-8 text-[15px] font-medium text-slate-600">
+      <li><a href="#how" class="hover:text-brand-700 transition-colors">How it works</a></li>
+      <li><a href="#features" class="hover:text-brand-700 transition-colors">Features</a></li>
+      <li><a href="#use-cases" class="hover:text-brand-700 transition-colors">Use cases</a></li>
+      <li><a href="#compare" class="hover:text-brand-700 transition-colors">Compare</a></li>
+      <li><a href="#faq" class="hover:text-brand-700 transition-colors">FAQ</a></li>
+    </ul>
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="#contact" class="px-4 py-2.5 rounded-xl text-[15px] font-semibold text-slate-700 hover:bg-slate-100 transition-colors">Book a call</a>
+      <a href="#start" class="px-5 py-2.5 rounded-xl text-[15px] font-semibold bg-brand-700 text-white hover:bg-brand-800 shadow-sm transition-colors">Create Your Page</a>
+    </div>
+    <button id="menuBtn" class="lg:hidden w-11 h-11 grid place-items-center rounded-xl hover:bg-slate-100" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </nav>
+  <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+    <ul class="px-5 py-4 flex flex-col gap-1 text-base font-medium">
+      <li><a href="#how" class="block py-3 px-3 rounded-lg hover:bg-slate-50">How it works</a></li>
+      <li><a href="#features" class="block py-3 px-3 rounded-lg hover:bg-slate-50">Features</a></li>
+      <li><a href="#use-cases" class="block py-3 px-3 rounded-lg hover:bg-slate-50">Use cases</a></li>
+      <li><a href="#compare" class="block py-3 px-3 rounded-lg hover:bg-slate-50">Compare</a></li>
+      <li><a href="#faq" class="block py-3 px-3 rounded-lg hover:bg-slate-50">FAQ</a></li>
+      <li class="pt-2"><a href="#start" class="block text-center py-3 rounded-xl bg-brand-700 text-white font-semibold">Create Your Page</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section id="start" class="relative overflow-hidden">
+  <div class="absolute inset-0 dots opacity-70 [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" aria-hidden="true"></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 pt-14 lg:pt-20 pb-20 grid lg:grid-cols-[1.05fr_1fr] gap-14 items-center">
+    <div>
+      <span class="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-3.5 py-1.5 text-sm font-semibold text-brand-800">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>
+        No-code + AI landing page builder
+      </span>
+      <h1 class="mt-6 text-[40px] leading-[1.08] sm:text-5xl lg:text-[64px] font-extrabold tracking-tight">
+        Website builder for small business, made for
+        <span class="block text-brand-700"><span id="rotWord" class="word">your business</span>.</span>
+      </h1>
+      <p class="mt-6 text-lg lg:text-xl leading-relaxed text-slate-600 max-w-xl">
+        Create a business page or landing page in minutes — no coding, no developer. Validate new ideas and turn search and ad visitors into real inquiries.
+      </p>
+      <div class="mt-9 flex flex-col sm:flex-row gap-3">
+        <a href="#start" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-brand-700 text-white font-semibold text-base hover:bg-brand-800 shadow-soft transition-all hover:-translate-y-0.5">
+          Create Your Page
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#how" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl border border-slate-300 bg-white font-semibold text-base text-ink hover:border-brand-300 hover:bg-brand-50 transition-colors">
+          See 3 Easy Steps
+        </a>
+      </div>
+      <ul class="mt-9 grid grid-cols-2 sm:flex sm:flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-slate-600">
+        <li class="flex items-center gap-2"><svg class="text-emerald-600" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>No coding needed</li>
+        <li class="flex items-center gap-2"><svg class="text-emerald-600" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Mobile-ready</li>
+        <li class="flex items-center gap-2"><svg class="text-emerald-600" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>SEO-ready</li>
+        <li class="flex items-center gap-2"><svg class="text-emerald-600" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Your own domain</li>
+      </ul>
+    </div>
+
+    <!-- Product mockup -->
+    <div class="relative">
+      <div class="rounded-2xl border border-slate-200 bg-white shadow-soft overflow-hidden">
+        <div class="flex items-center gap-2 px-4 h-11 border-b border-slate-200 bg-slate-50">
+          <span class="w-3 h-3 rounded-full bg-slate-300"></span><span class="w-3 h-3 rounded-full bg-slate-300"></span><span class="w-3 h-3 rounded-full bg-slate-300"></span>
+          <div class="ml-3 flex-1 max-w-xs h-7 rounded-md bg-white border border-slate-200 text-xs text-slate-500 flex items-center px-3">biztools.oxmite.com/editor</div>
+        </div>
+        <div class="grid grid-cols-[170px_1fr] sm:grid-cols-[200px_1fr] min-h-[400px]">
+          <!-- left panel -->
+          <div class="border-r border-slate-200 p-4 bg-white space-y-3 text-xs">
+            <p class="font-bold text-slate-800 text-[13px]">Business details</p>
+            <div><p class="text-slate-500 mb-1">Business name</p><div class="h-8 rounded-md border border-slate-200 px-2 flex items-center font-medium">Sweet Crumbs Bakery</div></div>
+            <div><p class="text-slate-500 mb-1">What you do</p><div class="h-8 rounded-md border border-slate-200 px-2 flex items-center">Custom cakes</div></div>
+            <div><p class="text-slate-500 mb-1">Page goal</p><div class="h-8 rounded-md border border-brand-300 bg-brand-50 px-2 flex items-center text-brand-800 font-semibold">Get orders</div></div>
+            <div><p class="text-slate-500 mb-1">City</p><div class="h-8 rounded-md border border-slate-200 px-2 flex items-center">Lahore</div></div>
+            <div class="h-9 rounded-md bg-brand-700 text-white font-semibold flex items-center justify-center gap-1.5">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>Generate page
+            </div>
+          </div>
+          <!-- preview -->
+          <div class="bg-brand-50/60 p-4 sm:p-5">
+            <div class="rounded-xl bg-white border border-slate-200 p-4 sm:p-5 h-full">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="font-extrabold text-ink">Sweet Crumbs</span>
+                <span class="hidden sm:flex gap-3 text-slate-500"><span>Menu</span><span>Reviews</span><span>Contact</span></span>
+              </div>
+              <div class="mt-5 grid sm:grid-cols-[1.2fr_1fr] gap-4 items-center">
+                <div>
+                  <p class="text-[17px] sm:text-xl font-extrabold leading-tight">Fresh custom cakes, baked in Lahore</p>
+                  <p class="mt-2 text-[11px] text-slate-500 leading-relaxed">Birthdays, weddings &amp; everyday treats — made to order.</p>
+                  <span class="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 text-white text-[11px] font-semibold px-3 py-2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Order on WhatsApp
+                  </span>
+                </div>
+                <div class="hidden sm:grid aspect-square rounded-xl bg-gradient-to-br from-brand-100 to-pink-100 place-items-center">
+                  <svg class="text-brand-700" width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3M12 8v3M17 8v3"/><path d="M7 4h.01M12 4h.01M17 4h.01"/></svg>
+                </div>
+              </div>
+              <div class="mt-5 grid grid-cols-3 gap-2 text-[10px] font-semibold text-slate-700">
+                <span class="rounded-lg bg-slate-50 border border-slate-200 px-2 py-2 text-center">Same-day delivery</span>
+                <span class="rounded-lg bg-slate-50 border border-slate-200 px-2 py-2 text-center">Eggless options</span>
+                <span class="rounded-lg bg-slate-50 border border-slate-200 px-2 py-2 text-center">Custom designs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- floating chips -->
+      <div class="floaty absolute -bottom-6 -left-3 sm:-left-8 flex items-center gap-3 rounded-2xl bg-white border border-slate-200 shadow-soft px-4 py-3">
+        <span class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-700 grid place-items-center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+        <div><p class="text-sm font-bold">Page published</p><p class="text-xs text-slate-500">sweetcrumbs.pk</p></div>
+      </div>
+      <div class="floaty absolute -top-5 -right-2 sm:-right-6 hidden sm:flex items-center gap-2 rounded-2xl bg-ink text-white shadow-soft px-4 py-2.5 text-xs font-semibold" style="animation-delay:1.5s">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>Mobile ✓
+        <span class="w-px h-4 bg-white/30"></span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>SEO ✓
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BUILT FOR STRIP ================= -->
+<section class="border-y border-slate-200 bg-slate-50/70">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-8 flex flex-col lg:flex-row lg:items-center gap-5 lg:gap-10">
+    <p class="text-sm font-semibold uppercase tracking-wider text-slate-500 shrink-0">Made for businesses like</p>
+    <ul class="flex flex-wrap gap-2.5 text-sm font-semibold text-slate-700">
+      <li class="rounded-full bg-white border border-slate-200 px-4 py-2">Home bakeries</li>
+      <li class="rounded-full bg-white border border-slate-200 px-4 py-2">Beauty salons</li>
+      <li class="rounded-full bg-white border border-slate-200 px-4 py-2">Medical clinics</li>
+      <li class="rounded-full bg-white border border-slate-200 px-4 py-2">Cafés</li>
+      <li class="rounded-full bg-white border border-slate-200 px-4 py-2">Freelancers</li>
+      <li class="rounded-full bg-white border border-slate-200 px-4 py-2">Online sellers</li>
+      <li class="rounded-full bg-white border border-slate-200 px-4 py-2">Agencies</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section id="how" class="py-24 lg:py-28 scroll-mt-20">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl">
+      <p class="text-sm font-bold uppercase tracking-wider text-brand-700">How it works</p>
+      <h2 class="mt-3 text-3xl lg:text-[44px] leading-tight font-extrabold tracking-tight">Live in three easy steps</h2>
+      <p class="mt-4 text-lg text-slate-600">No templates to wrestle with, no code to write. Tell us about your business and we build the first version for you.</p>
+    </div>
+    <ol class="mt-14 grid md:grid-cols-3 gap-6">
+      <li class="group relative rounded-3xl border border-slate-200 bg-white p-7 hover:border-brand-300 hover:shadow-soft transition-all">
+        <div class="flex items-center justify-between">
+          <span class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg></span>
+          <span class="text-5xl font-extrabold text-slate-100 group-hover:text-brand-100 transition-colors">01</span>
+        </div>
+        <h3 class="mt-6 text-xl font-bold">Add your business details</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Enter your business name, what you do, your page goal and your city. That's all we need to start.</p>
+      </li>
+      <li class="group relative rounded-3xl border border-slate-200 bg-white p-7 hover:border-brand-300 hover:shadow-soft transition-all">
+        <div class="flex items-center justify-between">
+          <span class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+          <span class="text-5xl font-extrabold text-slate-100 group-hover:text-brand-100 transition-colors">02</span>
+        </div>
+        <h3 class="mt-6 text-xl font-bold">Preview your page</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">See a ready sample page with a headline, an order button and highlights. Change any word or section you like.</p>
+      </li>
+      <li class="group relative rounded-3xl border border-slate-200 bg-white p-7 hover:border-brand-300 hover:shadow-soft transition-all">
+        <div class="flex items-center justify-between">
+          <span class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg></span>
+          <span class="text-5xl font-extrabold text-slate-100 group-hover:text-brand-100 transition-colors">03</span>
+        </div>
+        <h3 class="mt-6 text-xl font-bold">Publish with your domain</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Go live on your own domain, then share the link on WhatsApp, Instagram or Facebook.</p>
+      </li>
+    </ol>
+    <div class="mt-10 flex justify-center">
+      <a href="#start" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-brand-700 text-white font-semibold hover:bg-brand-800 transition-colors">Build Your Business Page
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES (BENTO) ================= -->
+<section id="features" class="py-24 lg:py-28 bg-slate-50 scroll-mt-20">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl">
+      <p class="text-sm font-bold uppercase tracking-wider text-brand-700">Core capabilities</p>
+      <h2 class="mt-3 text-3xl lg:text-[44px] leading-tight font-extrabold tracking-tight">Everything a small business page needs — already built in</h2>
+    </div>
+    <div class="mt-14 grid md:grid-cols-3 gap-5">
+      <!-- AI sections (large) -->
+      <article class="md:col-span-2 rounded-3xl bg-brand-950 text-white p-8 lg:p-10 relative overflow-hidden">
+        <div class="relative z-10 max-w-md">
+          <span class="w-12 h-12 rounded-2xl bg-white/10 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4"/></svg></span>
+          <h3 class="mt-6 text-2xl font-bold">AI Sections</h3>
+          <p class="mt-2 text-brand-100 leading-relaxed">Generate headlines, highlights and full sections from your business details — then edit anything in plain words.</p>
+        </div>
+        <div class="mt-8 grid sm:grid-cols-3 gap-3 relative z-10" aria-hidden="true">
+          <div class="rounded-xl bg-white/10 border border-white/15 p-4"><p class="text-xs text-brand-200">Headline</p><p class="mt-1 text-sm font-semibold">Fresh cakes, baked daily</p></div>
+          <div class="rounded-xl bg-white/10 border border-white/15 p-4"><p class="text-xs text-brand-200">Highlights</p><p class="mt-1 text-sm font-semibold">3 reasons to order</p></div>
+          <div class="rounded-xl bg-white/10 border border-white/15 p-4"><p class="text-xs text-brand-200">Call to action</p><p class="mt-1 text-sm font-semibold">Order on WhatsApp</p></div>
+        </div>
+        <div class="absolute -right-16 -top-16 w-72 h-72 rounded-full bg-brand-700/40 blur-3xl" aria-hidden="true"></div>
+      </article>
+      <!-- Presets -->
+      <article class="rounded-3xl bg-white border border-slate-200 p-8 hover:shadow-soft hover:border-brand-200 transition-all">
+        <span class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1"/><rect x="3" y="14" width="9" height="7" rx="1"/><rect x="16" y="14" width="5" height="7" rx="1"/></svg></span>
+        <h3 class="mt-6 text-xl font-bold">Page Presets</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Start from layouts made for bakeries, salons, clinics, cafés and more.</p>
+      </article>
+      <!-- CTA buttons -->
+      <article class="rounded-3xl bg-white border border-slate-200 p-8 hover:shadow-soft hover:border-brand-200 transition-all">
+        <span class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9l5 12 1.8-5.2L21 14z"/><path d="M7.2 2.2L8 5.1M5.1 8l-2.9-.8M14 4.1L12 6M6 12l-1.9 2"/></svg></span>
+        <h3 class="mt-6 text-xl font-bold">CTA Buttons</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Book Now, Get a Quote, Call and WhatsApp buttons built into every page.</p>
+        <div class="mt-5 flex flex-wrap gap-2" aria-hidden="true">
+          <span class="rounded-lg bg-brand-700 text-white text-xs font-semibold px-3 py-1.5">Book Now</span>
+          <span class="rounded-lg border border-slate-300 text-xs font-semibold px-3 py-1.5">Get a Quote</span>
+        </div>
+      </article>
+      <!-- Mobile ready -->
+      <article class="rounded-3xl bg-white border border-slate-200 p-8 hover:shadow-soft hover:border-brand-200 transition-all">
+        <span class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+        <h3 class="mt-6 text-xl font-bold">Mobile Ready</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Every section adapts to phones, tablets and desktops automatically.</p>
+      </article>
+      <!-- Clear copy -->
+      <article class="rounded-3xl bg-white border border-slate-200 p-8 hover:shadow-soft hover:border-brand-200 transition-all">
+        <span class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg></span>
+        <h3 class="mt-6 text-xl font-bold">Clear Copy</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Plain, benefit-led wording your customers understand at a glance.</p>
+      </article>
+      <!-- SEO (large) -->
+      <article class="md:col-span-2 rounded-3xl bg-white border border-slate-200 p-8 lg:p-10 hover:shadow-soft hover:border-brand-200 transition-all grid sm:grid-cols-2 gap-8 items-center">
+        <div>
+          <span class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <h3 class="mt-6 text-2xl font-bold">SEO Ready</h3>
+          <p class="mt-2 text-slate-600 leading-relaxed">Built to be found on Google from day one — the technical basics are handled for you.</p>
+        </div>
+        <ul class="space-y-3 text-sm font-medium">
+          <li class="flex items-center gap-3 rounded-xl bg-slate-50 border border-slate-200 px-4 py-3"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Proper heading hierarchy</li>
+          <li class="flex items-center gap-3 rounded-xl bg-slate-50 border border-slate-200 px-4 py-3"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Meta descriptions</li>
+          <li class="flex items-center gap-3 rounded-xl bg-slate-50 border border-slate-200 px-4 py-3"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Open Graph tags for sharing</li>
+          <li class="flex items-center gap-3 rounded-xl bg-slate-50 border border-slate-200 px-4 py-3"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Structured data</li>
+        </ul>
+      </article>
+      <!-- Quick publish -->
+      <article class="rounded-3xl bg-brand-700 text-white p-8">
+        <span class="w-12 h-12 rounded-2xl bg-white/15 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></span>
+        <h3 class="mt-6 text-xl font-bold">Quick Publish</h3>
+        <p class="mt-2 text-brand-100 leading-relaxed">Connect your domain and go live in a click. Update anytime — changes go live instantly.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VALIDATE ================= -->
+<section class="py-24 lg:py-28">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div>
+      <p class="text-sm font-bold uppercase tracking-wider text-brand-700">Validate before you build</p>
+      <h2 class="mt-3 text-3xl lg:text-[44px] leading-tight font-extrabold tracking-tight">Test your idea before you spend on a full website</h2>
+      <p class="mt-5 text-lg text-slate-600 leading-relaxed">Got a new product, service or offer? Put up one focused landing page, send some traffic to it and see if people actually inquire — before investing in a big build.</p>
+      <ul class="mt-8 space-y-4 text-slate-700">
+        <li class="flex gap-3"><svg class="text-brand-700 shrink-0 mt-0.5" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><span><strong class="font-semibold text-ink">Lower risk</strong> — learn what customers want first.</span></li>
+        <li class="flex gap-3"><svg class="text-brand-700 shrink-0 mt-0.5" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><span><strong class="font-semibold text-ink">Faster feedback</strong> — launch today, not next month.</span></li>
+        <li class="flex gap-3"><svg class="text-brand-700 shrink-0 mt-0.5" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><span><strong class="font-semibold text-ink">Real inquiries</strong> — clear buttons turn visitors into leads.</span></li>
+      </ul>
+      <a href="#start" class="mt-9 inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-brand-700 text-white font-semibold hover:bg-brand-800 transition-colors">Start Building Now
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+    <ol class="relative rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-8 space-y-3">
+      <li class="flex items-center gap-4 rounded-2xl bg-white border border-slate-200 p-4"><span class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 grid place-items-center shrink-0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2.3h6c0-1.1.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span><div><p class="font-bold">Rough idea</p><p class="text-sm text-slate-500">A new service, product or offer</p></div></li>
+      <li class="flex items-center gap-4 rounded-2xl bg-white border border-slate-200 p-4"><span class="w-11 h-11 rounded-xl bg-brand-100 text-brand-700 grid place-items-center shrink-0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1"/><rect x="3" y="14" width="9" height="7" rx="1"/><rect x="16" y="14" width="5" height="7" rx="1"/></svg></span><div><p class="font-bold">One focused page</p><p class="text-sm text-slate-500">Built with BizTools in minutes</p></div></li>
+      <li class="flex items-center gap-4 rounded-2xl bg-white border border-slate-200 p-4"><span class="w-11 h-11 rounded-xl bg-pink-100 text-accent grid place-items-center shrink-0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-5v12L3 14z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></span><div><p class="font-bold">Share &amp; promote</p><p class="text-sm text-slate-500">Ads, Google, WhatsApp, Instagram</p></div></li>
+      <li class="flex items-center gap-4 rounded-2xl bg-white border border-brand-300 ring-4 ring-brand-50 p-4"><span class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 grid place-items-center shrink-0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><div><p class="font-bold">Measure inquiries</p><p class="text-sm text-slate-500">Then build more of what works</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= BUILT FOR ================= -->
+<section class="pb-24 lg:pb-28">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl">
+      <p class="text-sm font-bold uppercase tracking-wider text-brand-700">Built for businesses</p>
+      <h2 class="mt-3 text-3xl lg:text-[44px] leading-tight font-extrabold tracking-tight">Whether you run one shop or manage many clients</h2>
+    </div>
+    <div class="mt-12 grid md:grid-cols-2 gap-6">
+      <article class="rounded-3xl border border-slate-200 p-8 lg:p-10 bg-gradient-to-b from-brand-50 to-white">
+        <span class="w-12 h-12 rounded-2xl bg-white border border-brand-200 text-brand-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg></span>
+        <h3 class="mt-6 text-2xl font-bold">Small &amp; local businesses</h3>
+        <p class="mt-3 text-slate-600 leading-relaxed">Get a professional page that shows what you offer, where you are and how to reach you — without hiring a developer.</p>
+        <ul class="mt-6 space-y-2.5 text-[15px] text-slate-700">
+          <li class="flex gap-2.5"><svg class="text-emerald-600 shrink-0 mt-0.5" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Show services, timings &amp; location</li>
+          <li class="flex gap-2.5"><svg class="text-emerald-600 shrink-0 mt-0.5" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>One-tap call &amp; WhatsApp buttons</li>
+          <li class="flex gap-2.5"><svg class="text-emerald-600 shrink-0 mt-0.5" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Edit your page anytime, yourself</li>
+        </ul>
+      </article>
+      <article class="rounded-3xl border border-slate-200 p-8 lg:p-10 bg-gradient-to-b from-pink-50 to-white">
+        <span class="w-12 h-12 rounded-2xl bg-white border border-pink-200 text-accent grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+        <h3 class="mt-6 text-2xl font-bold">Agencies &amp; service teams</h3>
+        <p class="mt-3 text-slate-600 leading-relaxed">Spin up a separate, focused page for every offer, client launch or paid campaign — no-code or with a Next.js workflow.</p>
+        <ul class="mt-6 space-y-2.5 text-[15px] text-slate-700">
+          <li class="flex gap-2.5"><svg class="text-emerald-600 shrink-0 mt-0.5" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>One page per service or campaign</li>
+          <li class="flex gap-2.5"><svg class="text-emerald-600 shrink-0 mt-0.5" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Made for paid traffic &amp; conversions</li>
+          <li class="flex gap-2.5"><svg class="text-emerald-600 shrink-0 mt-0.5" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Fast client launches</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= USE CASES ================= -->
+<section id="use-cases" class="py-24 lg:py-28 bg-slate-50 scroll-mt-20">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+      <div class="max-w-2xl">
+        <p class="text-sm font-bold uppercase tracking-wider text-brand-700">Use cases</p>
+        <h2 class="mt-3 text-3xl lg:text-[44px] leading-tight font-extrabold tracking-tight">A focused page for every kind of business</h2>
+      </div>
+      <a href="#start" class="inline-flex items-center gap-2 font-semibold text-brand-700 hover:text-brand-800">Build Your Page <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <article class="rounded-3xl bg-white border border-slate-200 p-7 hover:-translate-y-1 hover:shadow-soft transition-all flex flex-col">
+        <span class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3M12 8v3M17 8v3"/></svg></span>
+        <h3 class="mt-5 text-lg font-bold">Home bakery</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed flex-1">Show your cakes, take custom orders and get inquiries straight on WhatsApp.</p>
+        <span class="mt-5 self-start rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold px-3 py-1.5">Order on WhatsApp</span>
+      </article>
+      <article class="rounded-3xl bg-white border border-slate-200 p-7 hover:-translate-y-1 hover:shadow-soft transition-all flex flex-col">
+        <span class="w-12 h-12 rounded-2xl bg-pink-50 text-accent grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></svg></span>
+        <h3 class="mt-5 text-lg font-bold">Beauty salon</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed flex-1">List services and prices, and let clients book their appointment in seconds.</p>
+        <span class="mt-5 self-start rounded-lg bg-brand-50 text-brand-800 border border-brand-200 text-xs font-semibold px-3 py-1.5">Book Now</span>
+      </article>
+      <article class="rounded-3xl bg-white border border-slate-200 p-7 hover:-translate-y-1 hover:shadow-soft transition-all flex flex-col">
+        <span class="w-12 h-12 rounded-2xl bg-sky-50 text-sky-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg></span>
+        <h3 class="mt-5 text-lg font-bold">Freelancer</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed flex-1">Present your services and past work with one clear way for clients to hire you.</p>
+        <span class="mt-5 self-start rounded-lg bg-brand-50 text-brand-800 border border-brand-200 text-xs font-semibold px-3 py-1.5">Get a Quote</span>
+      </article>
+      <article class="rounded-3xl bg-white border border-slate-200 p-7 hover:-translate-y-1 hover:shadow-soft transition-all flex flex-col">
+        <span class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/><path d="M3.2 12h4.3l1.5-3 3 6 1.5-3h7.3"/></svg></span>
+        <h3 class="mt-5 text-lg font-bold">Medical clinic</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed flex-1">Share timings, doctors and location, with a one-tap button to call the clinic.</p>
+        <span class="mt-5 self-start rounded-lg bg-brand-50 text-brand-800 border border-brand-200 text-xs font-semibold px-3 py-1.5">Call the Clinic</span>
+      </article>
+      <article class="rounded-3xl bg-white border border-slate-200 p-7 hover:-translate-y-1 hover:shadow-soft transition-all flex flex-col">
+        <span class="w-12 h-12 rounded-2xl bg-orange-50 text-orange-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg></span>
+        <h3 class="mt-5 text-lg font-bold">Café</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed flex-1">Highlight your menu, opening hours and directions for walk-in customers.</p>
+        <span class="mt-5 self-start rounded-lg bg-brand-50 text-brand-800 border border-brand-200 text-xs font-semibold px-3 py-1.5">View Menu</span>
+      </article>
+      <article class="rounded-3xl bg-white border border-slate-200 p-7 hover:-translate-y-1 hover:shadow-soft transition-all flex flex-col">
+        <span class="w-12 h-12 rounded-2xl bg-teal-50 text-teal-700 grid place-items-center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+        <h3 class="mt-5 text-lg font-bold">Online store seller</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed flex-1">Feature your best-sellers and send buyers straight to order.</p>
+        <span class="mt-5 self-start rounded-lg bg-brand-50 text-brand-800 border border-brand-200 text-xs font-semibold px-3 py-1.5">Order Now</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPARISON ================= -->
+<section id="compare" class="py-24 lg:py-28 scroll-mt-20">
+  <div class="max-w-5xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto">
+      <p class="text-sm font-bold uppercase tracking-wider text-brand-700">Compare</p>
+      <h2 class="mt-3 text-3xl lg:text-[44px] leading-tight font-extrabold tracking-tight">BizTools vs. building from scratch</h2>
+      <p class="mt-4 text-lg text-slate-600">Skip the weeks of planning, coding and testing.</p>
+    </div>
+    <div class="mt-12 overflow-x-auto rounded-3xl border border-slate-200 shadow-sm">
+      <table class="w-full min-w-[620px] text-left">
+        <caption class="sr-only">Comparison of BizTools and building a website from scratch</caption>
+        <thead>
+          <tr class="text-sm">
+            <th scope="col" class="p-5 lg:px-7 font-semibold text-slate-500 bg-slate-50 w-[34%]">What matters</th>
+            <th scope="col" class="p-5 lg:px-7 bg-brand-700 text-white font-bold text-base w-[33%]">
+              <span class="flex items-center gap-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>BizTools</span>
+            </th>
+            <th scope="col" class="p-5 lg:px-7 font-semibold text-slate-700 bg-slate-50 text-base">From scratch</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200 text-[15px]">
+          <tr><th scope="row" class="p-5 lg:px-7 font-semibold">Time to launch</th><td class="p-5 lg:px-7 bg-brand-50/60 font-semibold text-brand-900"><span class="flex items-center gap-2"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Minutes</span></td><td class="p-5 lg:px-7 text-slate-600">Days or weeks</td></tr>
+          <tr><th scope="row" class="p-5 lg:px-7 font-semibold">Coding</th><td class="p-5 lg:px-7 bg-brand-50/60 font-semibold text-brand-900"><span class="flex items-center gap-2"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>None needed</span></td><td class="p-5 lg:px-7 text-slate-600">Yes, or hire a developer</td></tr>
+          <tr><th scope="row" class="p-5 lg:px-7 font-semibold">Page structure</th><td class="p-5 lg:px-7 bg-brand-50/60 font-semibold text-brand-900"><span class="flex items-center gap-2"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Ready-made sections</span></td><td class="p-5 lg:px-7 text-slate-600">Plan everything yourself</td></tr>
+          <tr><th scope="row" class="p-5 lg:px-7 font-semibold">Contact buttons</th><td class="p-5 lg:px-7 bg-brand-50/60 font-semibold text-brand-900"><span class="flex items-center gap-2"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Built into every page</span></td><td class="p-5 lg:px-7 text-slate-600">Easy to forget</td></tr>
+          <tr><th scope="row" class="p-5 lg:px-7 font-semibold">Mobile</th><td class="p-5 lg:px-7 bg-brand-50/60 font-semibold text-brand-900"><span class="flex items-center gap-2"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Automatic</span></td><td class="p-5 lg:px-7 text-slate-600">Extra work and testing</td></tr>
+          <tr><th scope="row" class="p-5 lg:px-7 font-semibold">SEO &amp; conversion flow</th><td class="p-5 lg:px-7 bg-brand-50/60 font-semibold text-brand-900"><span class="flex items-center gap-2"><svg class="text-emerald-600 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Included</span></td><td class="p-5 lg:px-7 text-slate-600">Manual setup</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" class="py-24 lg:py-28 bg-slate-50 scroll-mt-20">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-[0.8fr_1.2fr] gap-12">
+    <div class="lg:sticky lg:top-28 self-start">
+      <p class="text-sm font-bold uppercase tracking-wider text-brand-700">FAQ</p>
+      <h2 class="mt-3 text-3xl lg:text-[44px] leading-tight font-extrabold tracking-tight">Questions, answered</h2>
+      <p class="mt-4 text-lg text-slate-600">Everything you need to know before building your first page.</p>
+      <div class="mt-8 rounded-2xl bg-white border border-slate-200 p-6">
+        <p class="font-bold">Still have questions?</p>
+        <p class="mt-1 text-sm text-slate-600">Talk to the Oxmite team — we'll help you plan your page.</p>
+        <a href="#contact" class="mt-4 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-ink text-white font-semibold text-sm hover:bg-slate-800 transition-colors">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a Discovery Call</a>
+      </div>
+    </div>
+    <div class="space-y-3">
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm" open>
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">How fast can I create a website?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">Enter your business details, pick a preset and edit — your first page is ready in minutes.</p>
+      </details>
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">Does it support no-code and Next.js workflows?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">Yes. Build entirely without code, or use it alongside a Next.js workflow for custom launches.</p>
+      </details>
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">Can I test a business idea first?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">Yes. A single focused page is a quick, low-cost way to check real demand before you invest in a full website.</p>
+      </details>
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">Is it mobile-friendly?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">Yes. Every section adapts automatically to phones, tablets and desktops.</p>
+      </details>
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">Do I need design or coding skills?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">No. The layout, sections and buttons are arranged for you — you just add your details.</p>
+      </details>
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">Can I edit my page after publishing?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">Yes. Change headlines, copy and buttons anytime.</p>
+      </details>
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">Is it SEO-ready?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">Yes. Pages use a proper heading hierarchy, meta descriptions, Open Graph tags and structured data.</p>
+      </details>
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">Is it the best option for small businesses?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">It's ideal for focused, single-offer pages. If you need a large multi-page website, BizTools is a great first step.</p>
+      </details>
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">Can I make separate pages for each service or campaign?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">Yes. Create a dedicated page for every service, offer or ad campaign.</p>
+      </details>
+      <details class="group rounded-2xl bg-white border border-slate-200 open:border-brand-300 open:shadow-sm">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer p-5 lg:p-6 font-semibold text-[17px]">How do visitors become leads?<span class="faq-icon shrink-0 w-8 h-8 rounded-full bg-brand-50 text-brand-700 grid place-items-center transition-transform"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="px-5 lg:px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">Clear buttons like Book Now, Get a Quote or WhatsApp guide every visitor to take the next step.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="py-20 lg:py-24">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="relative overflow-hidden rounded-[32px] bg-brand-950 px-6 py-16 sm:px-12 lg:py-20 text-center">
+      <div class="absolute inset-0 dots opacity-[0.07]" aria-hidden="true"></div>
+      <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[520px] h-[520px] rounded-full bg-brand-700/40 blur-3xl" aria-hidden="true"></div>
+      <div class="relative">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white max-w-3xl mx-auto leading-tight">Build a business website you can launch with confidence</h2>
+        <p class="mt-5 text-lg text-brand-100 max-w-xl mx-auto">Start with your business details — your first page is ready in minutes.</p>
+        <div class="mt-9 flex flex-col sm:flex-row gap-3 justify-center">
+          <a href="#start" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white text-brand-900 font-bold hover:bg-brand-50 transition-colors">Build Your Page
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="#how" class="inline-flex items-center justify-center px-7 py-4 rounded-xl border border-white/30 text-white font-semibold hover:bg-white/10 transition-colors">Review the Steps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact" class="border-t border-slate-200 bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-16 grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
+    <div>
+      <a href="#" class="flex items-center gap-2.5 font-extrabold text-lg">
+        <span class="w-9 h-9 rounded-xl bg-brand-700 grid place-items-center text-white"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="9" height="7" rx="1.5"/><rect x="16" y="14" width="5" height="7" rx="1.5"/></svg></span>
+        Oxmite Digital
+      </a>
+      <p class="mt-4 text-slate-600 max-w-xs">Automations that ship &amp; keep running.</p>
+      <a href="#" class="mt-6 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-brand-700 text-white font-semibold text-sm hover:bg-brand-800 transition-colors">Book a Discovery Call</a>
+    </div>
+    <nav aria-label="Product">
+      <p class="font-bold text-sm uppercase tracking-wider text-slate-500">Product</p>
+      <ul class="mt-4 space-y-3 text-slate-700">
+        <li><a href="#how" class="hover:text-brand-700">How it works</a></li>
+        <li><a href="#features" class="hover:text-brand-700">Features</a></li>
+        <li><a href="#use-cases" class="hover:text-brand-700">Use cases</a></li>
+        <li><a href="#faq" class="hover:text-brand-700">FAQ</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Company">
+      <p class="font-bold text-sm uppercase tracking-wider text-slate-500">Company</p>
+      <ul class="mt-4 space-y-3 text-slate-700">
+        <li><a href="/about-us" class="hover:text-brand-700">About Us</a></li>
+        <li><a href="/services" class="hover:text-brand-700">Services</a></li>
+        <li><a href="/portfolio" class="hover:text-brand-700">Portfolio</a></li>
+        <li><a href="/blogs" class="hover:text-brand-700">Blogs</a></li>
+        <li><a href="/career" class="hover:text-brand-700">Career</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="font-bold text-sm uppercase tracking-wider text-slate-500">Contact</p>
+      <ul class="mt-4 space-y-3 text-slate-700">
+        <li><a href="tel:+923435006062" class="flex items-center gap-3 hover:text-brand-700"><svg class="text-brand-700" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+92 343 5006062</a></li>
+        <li><a href="mailto:oxmite@gmail.com" class="flex items-center gap-3 hover:text-brand-700"><svg class="text-brand-700" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>oxmite@gmail.com</a></li>
+        <li><a href="/contact-us" class="flex items-center gap-3 hover:text-brand-700"><svg class="text-brand-700" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-6 flex flex-col sm:flex-row gap-4 items-center justify-between text-sm text-slate-500">
+      <p>© 2026 Oxmite Digital Ltd. All rights reserved.</p>
+      <ul class="flex gap-6">
+        <li><a href="/terms" class="hover:text-brand-700">Terms</a></li>
+        <li><a href="/privacy" class="hover:text-brand-700">Privacy</a></li>
+        <li><a href="/cookies" class="hover:text-brand-700">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => {
+    const open = menu.classList.toggle('hidden') === false;
+    btn.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', 'false'); }));
+
+  // Rotating hero word
+  const words = ['your business', 'new ideas', 'service teams', 'Next.js launches'];
+  const el = document.getElementById('rotWord');
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let i = 0;
+    setInterval(() => {
+      i = (i + 1) % words.length;
+      el.classList.remove('word'); void el.offsetWidth; el.classList.add('word');
+      el.textContent = words[i];
+    }, 2600);
+  }
+</script>
+</body>
+</html>
