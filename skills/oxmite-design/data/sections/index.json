@@ -1,699 +1,329 @@
 [
   {
-    "id": "nav-sticky-tabs",
+    "id": "header",
     "type": "nav",
-    "file": "nav-sticky-tabs.html",
+    "label": "Header",
+    "file": "header.html",
     "tags": [
-      "sticky",
-      "header",
-      "pill buttons"
+      "always included"
     ],
-    "notes": "Sticky white header: brand, text links, outlined 'Sign in' pill + filled primary pill. Opens <main>; must be first.",
-    "source": "oxmite"
-  },
-  {
-    "id": "banner-offer",
-    "type": "banner",
-    "file": "banner-offer.html",
-    "tags": [
-      "offer",
-      "promo",
-      "banner"
-    ],
-    "notes": "Rounded tinted offer strip with icon circle, bold offer line and 'Claim offer' with arrow circle.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "hero-centered-media",
-    "type": "hero",
-    "file": "hero-centered-media.html",
-    "tags": [
-      "centered",
-      "media",
-      "mockup",
-      "local",
-      "listing",
-      "video"
-    ],
-    "notes": "Huge centered H1 + 2 pill buttons, then a wide 48px-rounded media stage with a phone/listing mockup and pause button.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "hero-split-mockup",
-    "type": "hero",
-    "file": "hero-split-mockup.html",
-    "tags": [
-      "split",
-      "mockup",
-      "saas",
-      "product ui",
-      "commerce"
-    ],
-    "notes": "Huge H1 left with 2 pill buttons; right a 48px-rounded colored panel with a phone search-results mockup and pause button.",
-    "source": "oxmite"
-  },
-  {
-    "id": "tabs-chip-switcher",
-    "type": "tabs",
-    "file": "tabs-chip-switcher.html",
-    "tags": [
-      "tabs",
-      "segmented",
-      "goals",
-      "channels",
-      "interactive"
-    ],
-    "notes": "Centered H2 + grey segmented pill control (white active pill); each panel = big H3 + button left, colored 48px panel with mockup right.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "feature-zigzag",
-    "type": "feature",
-    "file": "feature-zigzag.html",
-    "tags": [
-      "alternating",
-      "zigzag",
-      "features",
-      "chart",
-      "diagram"
-    ],
-    "notes": "Alternating rows: rounded mockup panel (diagram/chart) + big H2, text, filled + outlined pill buttons.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "feature-list-showcase",
-    "type": "feature",
-    "file": "feature-list-showcase.html",
-    "tags": [
-      "carousel",
-      "cards",
-      "pastel",
-      "feature",
-      "showcase",
-      "mockup"
-    ],
-    "notes": "Centered H2, then a swipeable row of big pastel cards (blue/yellow/green), each with title + text and a white UI mockup; chevrons + progress.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "cards-3up",
-    "type": "cards",
-    "file": "cards-3up.html",
-    "tags": [
-      "cards",
-      "dark",
-      "pastel",
-      "use cases",
-      "segments",
-      "grid"
-    ],
-    "notes": "Dark band: centered H2 + button, then 3 tall pastel cards with titles and mini UI mockups.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "steps-numbered",
-    "type": "steps",
-    "file": "steps-numbered.html",
-    "tags": [
-      "steps",
-      "how it works",
-      "numbers",
-      "process"
-    ],
-    "notes": "Grey band: centered H2 + button, 3 steps with big green number shapes (blob, circle, square).",
-    "source": "pattern-study"
-  },
-  {
-    "id": "statement-centered",
-    "type": "statement",
-    "file": "statement-centered.html",
-    "tags": [
-      "statement",
-      "trust",
-      "band",
-      "pill"
-    ],
-    "notes": "Brand-color band holding a white pill-shaped container with a centered H2 and one sentence.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "logos-integrations",
-    "type": "logos",
-    "file": "logos-integrations.html",
-    "tags": [
-      "logos",
-      "integrations",
-      "partners"
-    ],
-    "notes": "Split: H2 + text left, stack of outlined rounded partner tiles right.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "testimonials-carousel",
-    "type": "testimonials",
-    "file": "testimonials-carousel.html",
-    "tags": [
-      "testimonials",
-      "stories",
-      "dark",
-      "slides",
-      "stats"
-    ],
-    "notes": "Dark band: centered H2, big rounded photo + 2 pill photos, stat chip, large quote, name, story button, prev/next slides, disclaimer.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "resources-list",
-    "type": "resources",
-    "file": "resources-list.html",
-    "tags": [
-      "resources",
-      "articles",
-      "cards"
-    ],
-    "notes": "3 outlined rounded cards with an article title and 'Read this article' link.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "support-band",
-    "type": "support",
-    "file": "support-band.html",
-    "tags": [
-      "support",
-      "chat",
-      "contact",
-      "band"
-    ],
-    "notes": "Brand band with a big white rounded container: icon, H2 with brand-colored words, chip buttons (chat / call / schedule).",
-    "source": "pattern-study"
-  },
-  {
-    "id": "faq-accordion",
-    "type": "faq",
-    "file": "faq-accordion.html",
-    "tags": [
-      "faq",
-      "accordion",
-      "pill",
-      "expand all"
-    ],
-    "notes": "Centered H2, 'Expand all' link, pill-outlined <details> rows with + icon.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "cta-final",
-    "type": "cta",
-    "file": "cta-final.html",
-    "tags": [
-      "cta",
-      "closing",
-      "pill"
-    ],
-    "notes": "Light-grey pill-shaped container with centered closing H2, one line and the primary button. id=start.",
-    "source": "oxmite"
-  },
-  {
-    "id": "footer-columns",
-    "type": "footer",
-    "file": "footer-columns.html",
-    "tags": [
-      "footer",
-      "social",
+    "notes": "Always included",
+    "fields": [
+      "brand",
+      "logoUrl",
       "links",
-      "locale"
+      "signInLabel",
+      "signInHref",
+      "ctaLabel",
+      "ctaHref"
     ],
-    "notes": "Closes <main>. Light grey: Follow us icons, 4 link columns, legal row with brand + language select.",
-    "source": "pattern-study"
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "biztools-nav",
-    "type": "nav",
-    "file": "biztools-nav.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html (section 1)",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-hero",
-    "type": "hero",
-    "file": "biztools-hero.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html: \"Website builder for small business, made for your business.\"",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-logos",
-    "type": "logos",
-    "file": "biztools-logos.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html (section 3)",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-steps",
-    "type": "steps",
-    "file": "biztools-steps.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html: \"Live in three easy steps\"",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-cards",
-    "type": "cards",
-    "file": "biztools-cards.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html: \"Everything a small business page needs — already built in\"",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-feature",
-    "type": "feature",
-    "file": "biztools-feature.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html: \"Test your idea before you spend on a full website\"",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-feature-2",
-    "type": "feature",
-    "file": "biztools-feature-2.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html: \"Whether you run one shop or manage many clients\"",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-cards-2",
-    "type": "cards",
-    "file": "biztools-cards-2.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html: \"A focused page for every kind of business\"",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-compare",
-    "type": "compare",
-    "file": "biztools-compare.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html: \"BizTools vs. building from scratch\"",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-faq",
-    "type": "faq",
-    "file": "biztools-faq.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html: \"Questions, answered\"",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-cta",
-    "type": "cta",
-    "file": "biztools-cta.html",
-    "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
-    ],
-    "notes": "From biztools-original.html: \"Build a business website you can launch with confidence\"",
-    "source": "oxmite-ingested"
-  },
-  {
-    "id": "biztools-footer",
+    "id": "footer",
     "type": "footer",
-    "file": "biztools-footer.html",
+    "label": "Footer",
+    "file": "footer.html",
     "tags": [
-      "builder",
-      "no-code",
-      "violet",
-      "bento",
-      "biztools"
+      "always included"
     ],
-    "notes": "From biztools-original.html (section 12)",
-    "source": "oxmite-ingested"
+    "notes": "Always included",
+    "fields": [
+      "brand",
+      "text",
+      "links",
+      "copyright"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "subnav-anchor",
-    "type": "subnav",
-    "file": "subnav-anchor.html",
+    "id": "section-1",
+    "type": "section",
+    "label": "Section 1",
+    "file": "section-1.html",
     "tags": [
-      "subnav",
-      "anchor",
-      "enterprise",
-      "long page"
+      "selectable"
     ],
-    "notes": "Row of in-page anchor pills (Features, Solutions, Pricing, Stories, FAQ). Put right after the nav; remove links whose section is not on the page.",
-    "source": "pattern-study"
+    "notes": "Centered headline with a wide picture below",
+    "fields": [
+      "title",
+      "text",
+      "ctaLabel",
+      "ctaHref",
+      "imageUrl"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "hero-search",
-    "type": "hero",
-    "file": "hero-search.html",
+    "id": "section-2",
+    "type": "section",
+    "label": "Section 2",
+    "file": "section-2.html",
     "tags": [
-      "search",
-      "claim",
-      "listing",
-      "local",
-      "directory",
-      "dark"
+      "selectable"
     ],
-    "notes": "Dark centered H1 with a big search field + button (find/claim your business) and 2 real stats.",
-    "source": "pattern-study"
+    "notes": "Headline on the left, picture panel on the right",
+    "fields": [
+      "title",
+      "text",
+      "ctaLabel",
+      "ctaHref",
+      "secondLabel",
+      "secondHref",
+      "imageUrl"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "hero-photo-mosaic",
-    "type": "hero",
-    "file": "hero-photo-mosaic.html",
+    "id": "section-3",
+    "type": "section",
+    "label": "Section 3",
+    "file": "section-3.html",
     "tags": [
-      "photos",
-      "mosaic",
-      "education",
-      "healthcare",
-      "people",
-      "centered"
+      "selectable"
     ],
-    "notes": "Very large centered H1 + 2 buttons over a staggered 4-photo mosaic.",
-    "source": "pattern-study"
+    "notes": "Centered heading with a short line and a button",
+    "fields": [
+      "title",
+      "text",
+      "ctaLabel",
+      "ctaHref"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "logos-marquee",
-    "type": "logos",
-    "file": "logos-marquee.html",
+    "id": "section-4",
+    "type": "section",
+    "label": "Section 4",
+    "file": "section-4.html",
     "tags": [
-      "logos",
-      "marquee",
-      "scrolling",
-      "trust"
+      "selectable"
     ],
-    "notes": "Auto-scrolling logo strip with Pause/Play; wraps into a static grid under reduced motion.",
-    "source": "pattern-study"
+    "notes": "Colored slides you can flick through",
+    "fields": [
+      "items"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "cards-audience-split",
-    "type": "cards",
-    "file": "cards-audience-split.html",
+    "id": "section-5",
+    "type": "section",
+    "label": "Section 5",
+    "file": "section-5.html",
     "tags": [
-      "audience",
-      "segments",
-      "two up",
-      "small business",
-      "enterprise",
-      "chooser"
+      "selectable"
     ],
-    "notes": "Two large photo cards that route visitors by audience, each with its own button.",
-    "source": "pattern-study"
+    "notes": "Dark band with three colored picture cards",
+    "fields": [
+      "title",
+      "ctaLabel",
+      "ctaHref",
+      "items"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "cards-bento",
-    "type": "cards",
-    "file": "cards-bento.html",
+    "id": "section-6",
+    "type": "section",
+    "label": "Section 6",
+    "file": "section-6.html",
     "tags": [
-      "bento",
-      "grid",
-      "features",
-      "products",
-      "suite"
+      "selectable"
     ],
-    "notes": "Bento feature grid: 1 large mockup card, 1 dark wide card, 5 small tiles.",
-    "source": "pattern-study"
+    "notes": "Picture on one side, heading and text on the other",
+    "fields": [
+      "title",
+      "text",
+      "ctaLabel",
+      "ctaHref",
+      "secondLabel",
+      "secondHref",
+      "imageUrl",
+      "side"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "cards-values",
-    "type": "cards",
-    "file": "cards-values.html",
+    "id": "section-7",
+    "type": "section",
+    "label": "Section 7",
+    "file": "section-7.html",
     "tags": [
-      "values",
-      "privacy",
-      "trust",
-      "icons",
-      "three column"
+      "selectable"
     ],
-    "notes": "Quiet 3-column icon row for values or guarantees.",
-    "source": "pattern-study"
+    "notes": "Big rounded call-out in the main color",
+    "fields": [
+      "title",
+      "text",
+      "ctaLabel",
+      "ctaHref",
+      "tone"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "feature-accordion-media",
-    "type": "feature",
-    "file": "feature-accordion-media.html",
+    "id": "section-8",
+    "type": "section",
+    "label": "Section 8",
+    "file": "section-8.html",
     "tags": [
-      "accordion",
-      "vertical tabs",
-      "screenshot",
-      "enterprise",
-      "interactive"
+      "selectable"
     ],
-    "notes": "Vertical list of 4 features on the left; selecting one swaps the screenshot on the right.",
-    "source": "pattern-study"
+    "notes": "Four small cards with icons",
+    "fields": [
+      "title",
+      "items"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "gallery-filter",
-    "type": "gallery",
-    "file": "gallery-filter.html",
+    "id": "section-9",
+    "type": "section",
+    "label": "Section 9",
+    "file": "section-9.html",
     "tags": [
-      "gallery",
-      "portfolio",
-      "work",
-      "filter",
-      "case studies",
-      "creative",
-      "agency"
+      "selectable"
     ],
-    "notes": "Category filter chips over a 3-up work/case-study grid.",
-    "source": "pattern-study"
+    "notes": "Three numbered steps",
+    "fields": [
+      "title",
+      "text",
+      "ctaLabel",
+      "ctaHref",
+      "items"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "stats-band",
-    "type": "stats",
-    "file": "stats-band.html",
+    "id": "section-10",
+    "type": "section",
+    "label": "Section 10",
+    "file": "section-10.html",
     "tags": [
-      "stats",
-      "numbers",
-      "proof",
-      "dark",
-      "band"
+      "selectable"
     ],
-    "notes": "Dark band with 4 big numbers and a source line. Real figures only.",
-    "source": "pattern-study"
+    "notes": "Three tall pictures with captions",
+    "fields": [
+      "title",
+      "ctaLabel",
+      "ctaHref",
+      "items"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "testimonials-tabs-stats",
-    "type": "testimonials",
-    "file": "testimonials-tabs-stats.html",
+    "id": "section-11",
+    "type": "section",
+    "label": "Section 11",
+    "file": "section-11.html",
     "tags": [
-      "testimonials",
-      "segments",
-      "tabs",
-      "stats",
-      "case study"
+      "selectable"
     ],
-    "notes": "Segment tabs; each panel has photo, quote, attribution and 3 result stats.",
-    "source": "pattern-study"
+    "notes": "Three big numbers in a row",
+    "fields": [
+      "items"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "pricing-tiers",
-    "type": "pricing",
-    "file": "pricing-tiers.html",
+    "id": "section-12",
+    "type": "section",
+    "label": "Section 12",
+    "file": "section-12.html",
     "tags": [
-      "pricing",
-      "plans",
-      "tiers",
-      "monthly",
-      "yearly",
-      "subscription"
+      "selectable"
     ],
-    "notes": "Monthly/Yearly toggle with 3 plan cards, middle one marked Recommended.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "calculator-estimate",
-    "type": "calculator",
-    "file": "calculator-estimate.html",
-    "tags": [
-      "calculator",
-      "estimate",
-      "earnings",
+    "notes": "Dark band with a customer story and quote",
+    "fields": [
+      "title",
+      "imageUrl",
+      "stat",
+      "statLabel",
       "quote",
-      "slider",
-      "roi"
+      "author",
+      "ctaLabel",
+      "ctaHref"
     ],
-    "notes": "Category dropdown + quantity slider with a live estimate. Set real rates in the option values.",
-    "source": "pattern-study"
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "offers-picker",
-    "type": "offers",
-    "file": "offers-picker.html",
+    "id": "section-13",
+    "type": "section",
+    "label": "Section 13",
+    "file": "section-13.html",
     "tags": [
-      "offer",
-      "promo",
-      "radio cards",
-      "discount",
-      "campaign"
+      "selectable"
     ],
-    "notes": "3 selectable offer cards (radio) with one claim button and terms line.",
-    "source": "pattern-study"
+    "notes": "Cards that link to articles or tools",
+    "fields": [
+      "title",
+      "items"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "resources-updates",
-    "type": "resources",
-    "file": "resources-updates.html",
+    "id": "section-14",
+    "type": "section",
+    "label": "Section 14",
+    "file": "section-14.html",
     "tags": [
-      "news",
-      "updates",
-      "blog",
-      "events",
-      "cards"
+      "selectable"
     ],
-    "notes": "'What is new' row: 3 image cards with a type tag and link.",
-    "source": "pattern-study"
+    "notes": "Plans and prices side by side",
+    "fields": [
+      "title",
+      "text",
+      "items"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "lead-form",
-    "type": "cta",
-    "file": "lead-form.html",
+    "id": "section-15",
+    "type": "section",
+    "label": "Section 15",
+    "file": "section-15.html",
     "tags": [
-      "form",
-      "lead generation",
-      "contact",
-      "quote request",
-      "enterprise",
-      "sales"
+      "selectable"
     ],
-    "notes": "Split closing section with a lead form (segment, name, phone, email, message). id=start, so use it INSTEAD of cta-final.",
-    "source": "pattern-study"
+    "notes": "Questions that open to show the answer",
+    "fields": [
+      "title",
+      "items"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "hero-slideshow",
-    "type": "hero",
-    "file": "hero-slideshow.html",
+    "id": "section-16",
+    "type": "section",
+    "label": "Section 16",
+    "file": "section-16.html",
     "tags": [
-      "slideshow",
-      "carousel",
-      "animated",
-      "photos",
-      "hotel",
-      "autoplay"
+      "selectable"
     ],
-    "notes": "Centered H1 over a large auto-advancing photo slideshow with prev / pause / next.",
-    "source": "pattern-study"
+    "notes": "Soft rounded panel with a final call to action",
+    "fields": [
+      "title",
+      "text",
+      "ctaLabel",
+      "ctaHref"
+    ],
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   },
   {
-    "id": "hero-orbit",
-    "type": "hero",
-    "file": "hero-orbit.html",
+    "id": "section-17",
+    "type": "section",
+    "label": "Section 17",
+    "file": "section-17.html",
     "tags": [
-      "orbit",
-      "animated",
-      "rotating",
-      "creative",
-      "portfolio"
+      "selectable"
     ],
-    "notes": "Headline with a changing word, surrounded by 12 photos travelling an ellipse (small and faded at the back, large in front), with Pause.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "hero-kinetic",
-    "type": "hero",
-    "file": "hero-kinetic.html",
-    "tags": [
-      "animated",
-      "kinetic",
-      "words",
-      "full photo",
-      "bold",
-      "campaign"
+    "notes": "Dark band with floating picture cards",
+    "fields": [
+      "title",
+      "ctaLabel",
+      "ctaHref",
+      "items"
     ],
-    "notes": "Full-width rounded photo with giant words that change, then H1 and button, with Pause.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "hero-photo-strip",
-    "type": "hero",
-    "file": "hero-photo-strip.html",
-    "tags": [
-      "animated",
-      "moving photos",
-      "dark",
-      "premium",
-      "hotel",
-      "enterprise"
-    ],
-    "notes": "Black hero: a moving strip of large rounded photos above a big left-aligned H1, with Pause.",
-    "source": "pattern-study"
-  },
-  {
-    "id": "feature-scroll-scene",
-    "type": "feature",
-    "file": "feature-scroll-scene.html",
-    "tags": [
-      "animated",
-      "scroll",
-      "sticky",
-      "storytelling",
-      "how it works"
-    ],
-    "notes": "Sticky full-screen stage: background and screen card change through 3 steps as the visitor scrolls.",
-    "source": "pattern-study"
+    "source": "google-business-pages-study (layout rebuilt with own markup, not copied)"
   }
 ]

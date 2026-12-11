@@ -118,7 +118,7 @@ function designSystem(query, opts = {}) {
   const fonts = byId(db.fonts, opts.fonts || industry.typography) || db.fonts[0];
   // "--sections all" = catalog preview of every section, so the 7-section limit does not apply
   const showAll = opts.sections === 'all';
-  const everything = ['nav-sticky-tabs', ...db.sections.filter((s) => !['nav', 'footer'].includes(s.type)).map((s) => s.id), 'footer-columns'];
+  const everything = ['header', ...db.sections.filter((s) => !['nav', 'footer'].includes(s.type)).map((s) => s.id), 'footer'];
   const sections = (showAll ? everything : opts.sections ? String(opts.sections).split(',') : industry.sections)
     .map((id) => byId(db.sections, id.trim()))
     .filter(Boolean);
@@ -175,12 +175,20 @@ function fontLink(fonts) {
     .join('&');
   return `<link href="https://fonts.googleapis.com/css2?${fam}&display=swap" rel="stylesheet">`;
 }
+// The section library is styled by data/sections/_landing.css; one palette drives every colour on the page.
+function landingStyle(palette) {
+  const p = palette.brand['600'];
+  const a = palette.accent;
+  const m = (hex, t) => rgbToHex(mix(hexToRgb(hex, 'color'), 255, t));
+  const vars = `--p:${p};--pd:${palette.brand['700']};--pt:${palette.brand['50']};--a:${a};--onp:#ffffff;--c1:${m(p, 0.7)};--c2:${m(a, 0.62)};--c3:${m(p, 0.75)}`;
+  return `:root{${vars}}\n` + readFileSync(join(DATA, 'sections', '_landing.css'), 'utf8');
+}
 function build(query, args) {
   const ds = designSystem(query, args);
   const brand = args.brand && args.brand !== true ? String(args.brand) : '[Brand]';
   const ids = ds.sections.map((s) => s.id);
-  if (ids[0] !== 'nav-sticky-tabs') console.warn('! First section should be nav-sticky-tabs (it opens <main>).');
-  if (ids[ids.length - 1] !== 'footer-columns') console.warn('! Last section should be footer-columns (it closes <main>).');
+  if (ids[0] !== 'header') console.warn('! First section should be header.');
+  if (ids[ids.length - 1] !== 'footer') console.warn('! Last section should be footer.');
 
   const body = ds.sections
     .map((s) => {
@@ -203,6 +211,7 @@ function build(query, args) {
   };
   let html = readFileSync(join(ROOT, 'templates', 'base.html'), 'utf8').replace('{{BODY}}', body);
   html = html.replace(/\{\{([A-Z_]+)\}\}/g, (m, k) => (k in vars ? vars[k] : m));
+  html = html.replace('</head>', `<style>${landingStyle(ds.palette)}</style>\n</head>`);
   html = html.replace('--oxd-ring, #3369EE', `--oxd-ring, ${ds.palette.brand['400']}`);
 
   const out = args.out && args.out !== true ? resolve(String(args.out)) : null;

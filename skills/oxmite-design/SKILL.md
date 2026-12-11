@@ -12,6 +12,13 @@ Always build from this library instead of designing from scratch, so every page 
 All commands below run from this skill's folder. If your shell is elsewhere, use the absolute path
 to `bin/oxmite-design.js`.
 
+
+> **Section library (current).** `data/sections/` holds only the 17 numbered sections (`section-1` … `section-17`) plus
+> `header` and `footer`, rebuilt from the first five reference pages (Google Business Profile, Google Ads, Merchant
+> Center, Workspace, Bing Places). Header and footer are always included; every other section is the user's choice.
+> The BizPulse landing builder (`BizPlus/backend/modules/landingBuilder`) uses the same definitions. Older sections
+> and their ids mentioned below live in `_archive/sections-old/` and are no longer built.
+
 ## Workflow
 
 ### 1. Ask the user first (required)
